@@ -10,7 +10,7 @@ locals {
     aws_region       = var.aws_region
     asg_name         = local.asg_name
     target_group_arn = aws_lb_target_group.this.arn
-    coord_bucket     = aws_s3_bucket.control.bucket
+    coord_bucket     = local.control_bucket
     coord_prefix     = local.control_prefix
   })
 

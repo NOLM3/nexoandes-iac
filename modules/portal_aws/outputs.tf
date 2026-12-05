@@ -25,7 +25,7 @@ output "launch_template_version" {
 
 output "control_bucket" {
   description = "Bucket S3 privado de coordinación."
-  value       = aws_s3_bucket.control.bucket
+  value       = local.control_bucket
 }
 
 output "control_prefix" {
