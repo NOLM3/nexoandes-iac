@@ -64,6 +64,10 @@ run "user_data_comprimido_cabe_en_ec2" {
 run "primera_etapa_sin_asg" {
   command = plan
 
+  variables {
+    habilitar_asg = false
+  }
+
   assert {
     condition     = output.escalamiento.asg_creado == false && output.escalamiento.policy_type == null
     error_message = "Con habilitar_asg = false no debe crearse el ASG ni su política."
