@@ -1,4 +1,4 @@
-name: Terraform U2
+name: Terraform U3
 
 on:
   pull_request:
@@ -23,7 +23,7 @@ permissions:
 
 # Una sola ejecución a la vez sobre el mismo state.
 concurrency:
-  group: terraform-state-u2
+  group: terraform-state-u3
   cancel-in-progress: false
 
 env:
@@ -32,7 +32,7 @@ env:
   AWS_REGION: us-east-1
   # Archivos que definen el artefacto del Portal: si no cambian, build_ref no cambia
   # y un commit de documentación no reemplaza instancias.
-  ARTEFACTO: "templates/user_data_u2.sh.tpl variables.tf"
+  ARTEFACTO: "templates/user_data_u3.sh.tpl variables.tf"
 
 jobs:
   controles:
@@ -171,29 +171,18 @@ jobs:
       - name: Mostrar outputs
         run: terraform output
 
-      # El apply solo inicia el Instance Refresh: aquí se espera el resultado real del controlador.
-      - name: Esperar resultado del Instance Refresh
-        run: |
-          ASG=$(terraform output -raw asg_name)
-          for i in $(seq 1 80); do
-            ESTADO=$(aws autoscaling describe-instance-refreshes --auto-scaling-group-name "$ASG" \
-              --max-records 1 --query 'InstanceRefreshes[0].Status' --output text)
-            echo "$(date -u +%H:%M:%SZ) Instance Refresh: $ESTADO"
-            case "$ESTADO" in
-              None) echo "Sin Instance Refresh: despliegue inicial o sin cambio de Launch Template."; break ;;
-              Successful) break ;;
-              Failed|Cancelled|RollbackSuccessful|RollbackFailed) exit 1 ;;
-            esac
-            sleep 15
-          done
-          aws autoscaling describe-instance-refreshes --auto-scaling-group-name "$ASG" --max-records 1 \
-            --query 'InstanceRefreshes[0].{Id:InstanceRefreshId,Estado:Status,Inicio:StartTime,Fin:EndTime,Porcentaje:PercentageComplete}' \
-            --output table
-
+      # En la primera etapa no hay ASG; en la segunda, el apply ya esperó la capacidad inicial sana en el ALB.
       - name: Comprobar capacidad y destinos
         run: |
           ASG=$(terraform output -raw asg_name)
           TG=$(terraform output -raw target_group_arn)
+          if [ "$(terraform output -raw asg_habilitado)" != "true" ]; then
+            echo "Primera etapa: ASG no habilitado. Cargar operator.json en $(terraform output -raw control_bucket)/$(terraform output -raw control_prefix)/"
+            exit 0
+          fi
+          aws autoscaling describe-auto-scaling-groups --auto-scaling-group-names "$ASG" \
+            --query 'AutoScalingGroups[0].{Min:MinSize,Deseada:DesiredCapacity,Max:MaxSize,Salud:HealthCheckType,Gracia:HealthCheckGracePeriod}' \
+            --output table
           aws autoscaling describe-auto-scaling-groups --auto-scaling-group-names "$ASG" \
             --query 'AutoScalingGroups[0].Instances[].{Id:InstanceId,Zona:AvailabilityZone,Estado:LifecycleState,Salud:HealthStatus,LT:LaunchTemplate.Version}' \
             --output table
