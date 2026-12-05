@@ -89,7 +89,7 @@ variable "instance_profile_name" {
 variable "habilitar_asg" {
   description = "Etapa del despliegue. false: crea red, ALB, bucket, plantilla, panel y alarma sin instancias. true: crea el ASG y su política, una vez cargado el token en S3."
   type        = bool
-  default     = false
+  default     = true
 }
 
 variable "min_capacity" {
