@@ -1,0 +1,9 @@
+Sun Dec  6 12:51:23 AM UTC 2026
+{"application": "NexoAndes", "phase": "U3", "provider": "AWS", "package_version": "0.1.1", "app_version": "v1", "build": "94daaa192fc9", "student": "a006", "course": "c50", "x": 6, "identity": {"instanceId": "i-0b029d8b43b4266e2", "privateIp": "10.6.20.129", "availabilityZone": "us-east-1b", "region": "us-east-1", "accountId": "9438XXXX0153"}, "hostname": "ip-10-6-20-129", "response_utc": "2026-12-06T00:51:24+00:00", "functional": true}
+HTTP 200
+{"application": "NexoAndes", "phase": "U3", "provider": "AWS", "package_version": "0.1.1", "app_version": "v1", "build": "94daaa192fc9", "student": "a006", "course": "c50", "x": 6, "identity": {"instanceId": "i-00247a921fdd6a14d", "privateIp": "10.6.10.71", "availabilityZone": "us-east-1a", "region": "us-east-1", "accountId": "9438XXXX0153"}, "hostname": "ip-10-6-10-71", "response_utc": "2026-12-06T00:51:24+00:00", "functional": true}
+HTTP 200
+{"application": "NexoAndes", "phase": "U3", "provider": "AWS", "package_version": "0.1.1", "app_version": "v1", "build": "94daaa192fc9", "student": "a006", "course": "c50", "x": 6, "identity": {"instanceId": "i-00247a921fdd6a14d", "privateIp": "10.6.10.71", "availabilityZone": "us-east-1a", "region": "us-east-1", "accountId": "9438XXXX0153"}, "hostname": "ip-10-6-10-71", "response_utc": "2026-12-06T00:51:25+00:00", "functional": true}
+HTTP 200
+{"application": "NexoAndes", "phase": "U3", "provider": "AWS", "package_version": "0.1.1", "app_version": "v1", "build": "94daaa192fc9", "student": "a006", "course": "c50", "x": 6, "identity": {"instanceId": "i-0b029d8b43b4266e2", "privateIp": "10.6.20.129", "availabilityZone": "us-east-1b", "region": "us-east-1", "accountId": "9438XXXX0153"}, "hostname": "ip-10-6-20-129", "response_utc": "2026-12-06T00:51:25+00:00", "functional": true}
+HTTP 200

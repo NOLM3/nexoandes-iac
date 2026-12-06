@@ -1,0 +1,1283 @@
+=== 2026-12-06T19:01:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0656a53688dd3fa53	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0656a53688dd3fa53	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+2026-12-06T18:39:46.204000+00:00	Successful	Launching a new EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:23:13.022000+00:00	Successful	Launching a new EC2 instance: i-0cd5b4376b07f6d68
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:00:00+00:00	0.7904134941372787
+=== 2026-12-06T19:02:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0656a53688dd3fa53	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0656a53688dd3fa53	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+2026-12-06T18:39:46.204000+00:00	Successful	Launching a new EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:23:13.022000+00:00	Successful	Launching a new EC2 instance: i-0cd5b4376b07f6d68
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:01:00+00:00	0.927034545329922
+=== 2026-12-06T19:02:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0656a53688dd3fa53	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0656a53688dd3fa53	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+2026-12-06T18:39:46.204000+00:00	Successful	Launching a new EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:23:13.022000+00:00	Successful	Launching a new EC2 instance: i-0cd5b4376b07f6d68
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:01:00+00:00	0.927034545329922
+=== 2026-12-06T19:03:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0656a53688dd3fa53	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0656a53688dd3fa53	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+2026-12-06T18:39:46.204000+00:00	Successful	Launching a new EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:23:13.022000+00:00	Successful	Launching a new EC2 instance: i-0cd5b4376b07f6d68
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:02:00+00:00	0.6615073542447503
+=== 2026-12-06T19:03:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0656a53688dd3fa53	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0656a53688dd3fa53	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+2026-12-06T18:39:46.204000+00:00	Successful	Launching a new EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:23:13.022000+00:00	Successful	Launching a new EC2 instance: i-0cd5b4376b07f6d68
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:02:00+00:00	0.6615073542447503
+=== 2026-12-06T19:04:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0656a53688dd3fa53	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0656a53688dd3fa53	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+2026-12-06T18:39:46.204000+00:00	Successful	Launching a new EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:23:13.022000+00:00	Successful	Launching a new EC2 instance: i-0cd5b4376b07f6d68
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:03:00+00:00	0.7971616179649911
+=== 2026-12-06T19:04:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0656a53688dd3fa53	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0656a53688dd3fa53	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+2026-12-06T18:39:46.204000+00:00	Successful	Launching a new EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:23:13.022000+00:00	Successful	Launching a new EC2 instance: i-0cd5b4376b07f6d68
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:03:00+00:00	0.7971616179649911
+=== 2026-12-06T19:05:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0656a53688dd3fa53	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0656a53688dd3fa53	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+2026-12-06T18:39:46.204000+00:00	Successful	Launching a new EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:23:13.022000+00:00	Successful	Launching a new EC2 instance: i-0cd5b4376b07f6d68
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:04:00+00:00	0.8189406886577362
+=== 2026-12-06T19:05:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0656a53688dd3fa53	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0656a53688dd3fa53	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+2026-12-06T18:39:46.204000+00:00	Successful	Launching a new EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:23:13.022000+00:00	Successful	Launching a new EC2 instance: i-0cd5b4376b07f6d68
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:04:00+00:00	0.8189406886577362
+=== 2026-12-06T19:06:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0656a53688dd3fa53	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0656a53688dd3fa53	unhealthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+2026-12-06T18:39:46.204000+00:00	Successful	Launching a new EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:23:13.022000+00:00	Successful	Launching a new EC2 instance: i-0cd5b4376b07f6d68
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:05:00+00:00	0.8844932701216182
+=== 2026-12-06T19:06:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0656a53688dd3fa53	us-east-1a	InService	Unhealthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0656a53688dd3fa53	unhealthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:40.859000+00:00	WaitingForELBConnectionDraining	Terminating EC2 instance: i-0656a53688dd3fa53 - Waiting For ELB Connection Draining.
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+2026-12-06T18:39:46.204000+00:00	Successful	Launching a new EC2 instance: i-0656a53688dd3fa53
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:05:00+00:00	0.8844932701216182
+=== 2026-12-06T19:07:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0656a53688dd3fa53	us-east-1a	Terminating	Unhealthy	4
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	unhealthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	WaitingForInstanceWarmup	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	InProgress	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:06:00+00:00	1.0593068214435315
+=== 2026-12-06T19:07:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	unhealthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	WaitingForInstanceWarmup	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:06:00+00:00	1.0593068214435315
+=== 2026-12-06T19:08:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	WaitingForInstanceWarmup	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:07:00+00:00	0.8410639042019885
+=== 2026-12-06T19:08:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	WaitingForInstanceWarmup	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:07:00+00:00	0.8410639042019885
+=== 2026-12-06T19:09:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	WaitingForInstanceWarmup	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:08:00+00:00	0.8339309838717748
+=== 2026-12-06T19:09:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	WaitingForInstanceWarmup	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:08:00+00:00	0.8339309838717748
+=== 2026-12-06T19:10:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	WaitingForInstanceWarmup	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:09:00+00:00	0.7649455392034589
+=== 2026-12-06T19:10:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	WaitingForInstanceWarmup	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:09:00+00:00	0.7649455392034589
+=== 2026-12-06T19:11:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	WaitingForInstanceWarmup	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:10:00+00:00	0.7600434310532029
+=== 2026-12-06T19:11:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	WaitingForInstanceWarmup	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:10:00+00:00	0.7600434310532029
+=== 2026-12-06T19:12:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:11:00+00:00	0.775
+=== 2026-12-06T19:12:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:11:00+00:00	0.775
+=== 2026-12-06T19:13:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:12:00+00:00	0.8009175086443462
+=== 2026-12-06T19:13:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:12:00+00:00	0.8009175086443462
+=== 2026-12-06T19:14:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:13:00+00:00	0.807709440293154
+=== 2026-12-06T19:14:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:13:00+00:00	0.807709440293154
+=== 2026-12-06T19:15:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:14:00+00:00	0.6503569306870676
+=== 2026-12-06T19:15:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:14:00+00:00	0.6503569306870676
+=== 2026-12-06T19:16:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:15:00+00:00	0.7959535751492652
+=== 2026-12-06T19:16:39Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:15:00+00:00	0.7959535751492652
+=== 2026-12-06T19:17:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:16:00+00:00	0.7414978445517957
+=== 2026-12-06T19:17:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:16:00+00:00	0.7414978445517957
+=== 2026-12-06T19:18:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:17:00+00:00	0.8320884199916906
+=== 2026-12-06T19:18:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:17:00+00:00	0.8320884199916906
+=== 2026-12-06T19:19:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:18:00+00:00	0.7383685010800833
+=== 2026-12-06T19:19:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:18:00+00:00	0.7383685010800833
+=== 2026-12-06T19:20:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:19:00+00:00	0.7915986224518134
+=== 2026-12-06T19:20:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:19:00+00:00	0.7915986224518134
+=== 2026-12-06T19:21:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:20:00+00:00	0.782440949759553
+=== 2026-12-06T19:21:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:20:00+00:00	0.782440949759553
+=== 2026-12-06T19:22:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:21:00+00:00	0.763484885326291
+=== 2026-12-06T19:22:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:21:00+00:00	0.763484885326291
+=== 2026-12-06T19:23:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:22:00+00:00	0.8116857879317114
+=== 2026-12-06T19:23:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:22:00+00:00	0.8116857879317114
+=== 2026-12-06T19:24:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:23:00+00:00	0.7332489990017719
+=== 2026-12-06T19:24:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:23:00+00:00	0.7332489990017719
+=== 2026-12-06T19:25:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:24:00+00:00	0.8007017293790322
+=== 2026-12-06T19:25:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:24:00+00:00	0.8007017293790322
+=== 2026-12-06T19:26:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:25:00+00:00	0.7248988711012128
+=== 2026-12-06T19:26:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:25:00+00:00	0.7248988711012128
+=== 2026-12-06T19:27:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:26:00+00:00	0.7207916595489867
+=== 2026-12-06T19:27:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:26:00+00:00	0.7207916595489867
+=== 2026-12-06T19:28:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:27:00+00:00	0.600227879137248
+=== 2026-12-06T19:28:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:27:00+00:00	0.600227879137248
+=== 2026-12-06T19:29:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:28:00+00:00	0.7839081251147497
+=== 2026-12-06T19:29:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:28:00+00:00	0.7839081251147497
+=== 2026-12-06T19:30:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:29:00+00:00	0.7324980184135113
+=== 2026-12-06T19:30:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:29:00+00:00	0.7324980184135113
+=== 2026-12-06T19:31:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:30:00+00:00	0.8259917088463102
+=== 2026-12-06T19:31:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:30:00+00:00	0.8259917088463102
+=== 2026-12-06T19:32:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:31:00+00:00	0.7746771279164655
+=== 2026-12-06T19:32:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:31:00+00:00	0.7746771279164655
+=== 2026-12-06T19:33:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:32:00+00:00	0.7613386735993023
+=== 2026-12-06T19:33:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:32:00+00:00	0.7613386735993023
+=== 2026-12-06T19:34:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:33:00+00:00	0.7786809139150681
+=== 2026-12-06T19:34:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:33:00+00:00	0.7786809139150681
+=== 2026-12-06T19:35:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:34:00+00:00	0.7581241696793436
+=== 2026-12-06T19:35:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:34:00+00:00	0.7581241696793436
+=== 2026-12-06T19:36:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:35:00+00:00	0.7974297610352026
+=== 2026-12-06T19:36:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:35:00+00:00	0.7974297610352026
+=== 2026-12-06T19:37:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:36:00+00:00	0.7289073725516604
+=== 2026-12-06T19:37:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:36:00+00:00	0.7289073725516604
+=== 2026-12-06T19:38:09Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:37:00+00:00	0.7992638471667659
+=== 2026-12-06T19:38:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:37:00+00:00	0.7992638471667659
+=== 2026-12-06T19:39:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:38:00+00:00	0.7258201781000504
+=== 2026-12-06T19:39:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:38:00+00:00	0.7258201781000504
+=== 2026-12-06T19:40:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:39:00+00:00	0.7700017474289169
+=== 2026-12-06T19:40:38Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:39:00+00:00	0.7700017474289169
+=== 2026-12-06T19:41:08Z
+-- Capacidad (mínima, deseada, máxima):
+2	2	4
+-- Instancias (id, zona, ciclo de vida, salud, versión LT):
+i-0838fac57a65fd032	us-east-1a	InService	Healthy	4
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy	4
+-- Destinos del ALB (id, estado):
+i-0cd5b4376b07f6d68	healthy
+i-0838fac57a65fd032	healthy
+-- Últimas actividades del ASG (inicio, estado, descripción):
+2026-12-06T19:06:42.883000+00:00	Successful	Launching a new EC2 instance: i-0838fac57a65fd032
+2026-12-06T19:06:40.859000+00:00	Successful	Terminating EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:56:28.021000+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+None
+-- CPU promedio del ASG, último dato de 60 s (hora del dato, %):
+2026-12-06T19:40:00+00:00	0.5594654597756852
+=== 2026-12-06T19:41:38Z
+-- Capacidad (mínima, deseada, máxima):

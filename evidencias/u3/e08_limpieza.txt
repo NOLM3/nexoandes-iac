@@ -1,0 +1,25 @@
+Verificación de limpieza (UTC): 2026-12-06T20:11:09Z
+Destroy complete! Resources: 26 destroyed.[0m
+== us-east-1
+EC2 no terminadas: 0
+ASG: 0
+ALB: 0
+Target groups: 0
+Launch templates na-: 0
+Alarmas na-u3: 0
+Paneles na-u3: 0
+VPC 10.6.0.0/16: 0
+== us-west-2
+EC2 no terminadas: 0
+ASG: 0
+ALB: 0
+Target groups: 0
+Launch templates na-: 0
+Alarmas na-u3: 0
+Paneles na-u3: 0
+VPC 10.6.0.0/16: 0
+Bucket de control: 
+aws: [ERROR]: An error occurred (404) when calling the HeadBucket operation: Not Found
+eliminado
+Bucket del backend (se conserva): 1 objeto(s) en u3/
+Alarmas de la política (TargetTracking): 0
