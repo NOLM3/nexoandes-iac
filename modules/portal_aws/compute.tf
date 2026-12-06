@@ -19,40 +19,24 @@ locals {
     portal_config_b64 = base64encode(jsonencode(local.portal_config))
   })
 
-  # Corrección de permisos, en una parte separada que cloud-init ejecuta después del artefacto.
+  # Corrección de permisos, agregada al final del script del artefacto (el archivo .tpl no se modifica).
   # La plantilla crea el venv como root con umask 027 (root:root, 0750) y el servicio corre como
   # el usuario nexoandes, que no puede ejecutar el intérprete: systemd falla con status=203/EXEC.
   # Se da al grupo nexoandes lectura y ejecución sobre el venv y se reinicia el servicio.
+  # No se usa MIME multiparte: cloud-init no logra escribir una parte 7bit con caracteres UTF-8
+  # (el HTML del Portal contiene "·") y descarta el artefacto completo.
   correccion_venv = <<-EOT
-    #!/bin/bash
-    set -euo pipefail
+    # --- Corrección de permisos del venv (NexoAndes U3, agregada por Terraform) ---
     chgrp -R nexoandes /opt/nexoandes/venv
     chmod -R g+rX /opt/nexoandes/venv
     systemctl reset-failed nexoandes-u3.service || true
     systemctl restart nexoandes-u3.service
   EOT
 
-  # User data MIME multiparte: 01 artefacto docente, 02 corrección de permisos (orden por nombre).
-  user_data_mime = join("\n", [
-    "Content-Type: multipart/mixed; boundary=\"==NEXOANDES==\"",
-    "MIME-Version: 1.0",
-    "",
-    "--==NEXOANDES==",
-    "Content-Type: text/x-shellscript; charset=\"utf-8\"",
-    "Content-Disposition: attachment; filename=\"01-portal-u3.sh\"",
-    "",
-    local.bootstrap_portal,
-    "--==NEXOANDES==",
-    "Content-Type: text/x-shellscript; charset=\"utf-8\"",
-    "Content-Disposition: attachment; filename=\"02-permisos-venv.sh\"",
-    "",
-    local.correccion_venv,
-    "--==NEXOANDES==--",
-    "",
-  ])
+  user_data_script = join("\n", [local.bootstrap_portal, local.correccion_venv])
 
   # El conjunto supera 16 KiB sin comprimir: el README exige base64gzip, sin otro base64encode.
-  user_data_b64 = base64gzip(local.user_data_mime)
+  user_data_b64 = base64gzip(local.user_data_script)
 }
 
 # Plantilla de cómputo versionada: cada cambio de bootstrap, AMI o tipo crea una versión nueva.
