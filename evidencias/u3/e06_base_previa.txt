@@ -1,0 +1,11 @@
+Base previa a la falla (UTC): 2026-12-06T19:02:10Z
+2	2	4	ELB	300
+i-0656a53688dd3fa53	us-east-1a	InService	Healthy
+i-0cd5b4376b07f6d68	us-east-1b	InService	Healthy
+2026-12-06T18:56:28.021000+00:00	2026-12-06T18:57:40+00:00	Successful	Terminating EC2 instance: i-0af1f638414c1fe5c
+2026-12-06T18:39:46.204000+00:00	2026-12-06T18:44:50+00:00	Successful	Launching a new EC2 instance: i-0656a53688dd3fa53
+2026-12-06T18:23:13.022000+00:00	2026-12-06T18:28:17+00:00	Successful	Launching a new EC2 instance: i-0cd5b4376b07f6d68
+2026-12-06T18:23:12.842000+00:00	2026-12-06T18:28:17+00:00	Successful	Launching a new EC2 instance: i-0af1f638414c1fe5c
+2026-12-06T17:51:03.252000+00:00	2026-12-06T17:51:07+00:00	Cancelled	Launching a new EC2 instance: i-0aba2b1405d9ed9f4.  Status Reason: Instance became unhealthy while waiting for instance to be in InService state. Termination Reason: Client.InternalError: Client error on launch
+2026-12-06T17:51:03.184000+00:00	2026-12-06T17:51:07+00:00	Cancelled	Launching a new EC2 instance: i-039bcd76d1c3b7a2a.  Status Reason: Instance became unhealthy while waiting for instance to be in InService state. Termination Reason: Client.InternalError: Client error on launch
+None
