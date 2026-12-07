@@ -33,3 +33,7 @@ credentials.*
 .DS_Store
 *.swp
 *.tmp
+
+# Token del operador del Portal U3 (nunca en el repositorio)
+operator.json
+.nexoandes_operator.json
