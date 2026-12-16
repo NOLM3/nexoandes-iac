@@ -11,7 +11,7 @@ permissions:
   contents: read
 
 env:
-  ENDPOINT: http://na-u2-c50-a006-alb-1551438910.us-east-1.elb.amazonaws.com
+  ENDPOINT: http://na-u2-c50-a006-alb-1249486802.us-east-1.elb.amazonaws.com
   ASG: na-u3-c50-a006-asg
   TARGET_GROUP: na-u2-c50-a006-tg
   MINUTOS: "40"
