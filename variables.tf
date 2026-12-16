@@ -31,13 +31,13 @@ variable "build_ref" {
 }
 
 variable "app_version" {
-  description = "Versión funcional del Portal prevista para los ensayos U3. La U3 no exige otra actualización v1-v2."
+  description = "Versión funcional del Portal. Examen Transversal: la versión objetivo es et, distinta de la base v1."
   type        = string
-  default     = "v1"
+  default     = "et"
 
   validation {
-    condition     = contains(["v1", "v2"], var.app_version)
-    error_message = "app_version debe ser v1 o v2."
+    condition     = contains(["v1", "v2", "et"], var.app_version)
+    error_message = "app_version debe ser v1, v2 o et."
   }
 }
 
@@ -104,9 +104,9 @@ variable "min_capacity" {
 }
 
 variable "max_capacity" {
-  description = "Capacidad máxima del ASG. Sumada a la reserva de reemplazo no puede superar las seis EC2 del curso."
+  description = "Capacidad máxima del ASG (Examen Transversal: 3). Sumada a la reserva de reemplazo no puede superar las seis EC2 del curso."
   type        = number
-  default     = 4
+  default     = 3
 
   validation {
     condition     = var.max_capacity > var.min_capacity && var.max_capacity + var.replacement_reserve <= 6
@@ -126,9 +126,9 @@ variable "replacement_reserve" {
 }
 
 variable "cpu_target" {
-  description = "Objetivo de la política de seguimiento: CPU promedio del ASG, en porcentaje."
+  description = "Objetivo de la política de seguimiento: CPU promedio del ASG, en porcentaje (Examen Transversal: 40)."
   type        = number
-  default     = 25
+  default     = 40
 
   validation {
     condition     = var.cpu_target >= 10 && var.cpu_target <= 90

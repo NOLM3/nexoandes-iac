@@ -47,8 +47,8 @@ run "red_y_nombres_segun_convencion" {
   }
 
   assert {
-    condition     = output.asg_name == "na-u3-c50-a006-asg" && output.control_prefix == "na-u3-c50-a006/control"
-    error_message = "El ASG y el prefijo de control deben tener nombres estables con el prefijo U3."
+    condition     = output.asg_name == "na-u3-c50-a006-asg-et-abc1234def56" && output.control_prefix == "na-u3-c50-a006/control"
+    error_message = "El ASG debe llevar versión y build en el nombre (blue-green) y el prefijo de control debe ser estable."
   }
 }
 
@@ -82,13 +82,26 @@ run "segunda_etapa_con_asg_y_politica" {
   }
 
   assert {
-    condition     = output.escalamiento.asg_creado && output.escalamiento.health_check_type == "ELB" && output.escalamiento.max_size == 4
-    error_message = "El ASG debe existir, usar salud ELB y tener un máximo de 4 instancias."
+    condition     = output.escalamiento.asg_creado && output.escalamiento.health_check_type == "ELB" && output.escalamiento.max_size == 3
+    error_message = "El ASG debe existir, usar salud ELB y tener un máximo de 3 instancias."
   }
 
   assert {
     condition     = output.escalamiento.policy_type == "TargetTrackingScaling"
     error_message = "La política debe ser de seguimiento de objetivo."
+  }
+}
+
+run "version_et_cambia_el_nombre_del_asg" {
+  command = plan
+
+  variables {
+    app_version = "v1"
+  }
+
+  assert {
+    condition     = output.asg_name == "na-u3-c50-a006-asg-v1-abc1234def56"
+    error_message = "Otra versión debe producir otro nombre de ASG, para que el reemplazo cree un grupo nuevo."
   }
 }
 
@@ -134,3 +147,4 @@ run "rechaza_x_fuera_de_rango" {
 
   expect_failures = [var.x]
 }
+

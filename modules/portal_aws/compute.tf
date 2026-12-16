@@ -1,8 +1,9 @@
 data "aws_caller_identity" "current" {}
 
 locals {
-  # Nombre estable: la plantilla lo recibe como entrada, así que no puede depender del recurso ASG.
-  asg_name = "${var.name_prefix_u3}-asg"
+  # El nombre del ASG depende de la versión y del build (variables, no recursos): la plantilla lo recibe
+  # como entrada sin formar un ciclo. Una versión o un build nuevos crean un ASG nuevo (blue-green heredado de U2).
+  asg_name = "${var.name_prefix_u3}-asg-${var.app_version}-${var.build_ref}"
 
   # Parámetros completos del Portal U3: los fijos del código más los que dependen de recursos.
   portal_config = merge(var.portal_config, {
@@ -99,6 +100,8 @@ resource "aws_launch_template" "this" {
 }
 
 # Controlador de capacidad y de remediación. Se crea en la segunda etapa, cuando bucket y token existen.
+# Controlador único del cambio de versión: Terraform reemplaza el grupo completo (blue-green sobre el mismo ALB,
+# estrategia heredada de U2). El Learner Lab bloquea autoscaling:StartInstanceRefresh con una SCP.
 resource "aws_autoscaling_group" "this" {
   count = var.habilitar_asg ? 1 : 0
 
@@ -117,6 +120,7 @@ resource "aws_autoscaling_group" "this" {
   desired_capacity = var.min_capacity
 
   # Terraform espera la capacidad inicial sana en el ALB antes de terminar el apply.
+  # En un reemplazo, el grupo anterior se destruye solo después de esta espera; si falla, sigue atendiendo.
   min_elb_capacity          = var.min_capacity
   wait_for_capacity_timeout = "15m"
 
@@ -153,9 +157,11 @@ resource "aws_autoscaling_group" "this" {
     }
   }
 
+  # create_before_destroy: el grupo nuevo se crea y queda sano antes de destruir el anterior.
   # La política ajusta desired_capacity: un apply posterior no debe deshacer ese ajuste legítimo.
   lifecycle {
-    ignore_changes = [desired_capacity]
+    create_before_destroy = true
+    ignore_changes        = [desired_capacity]
   }
 
   depends_on = [
@@ -180,5 +186,10 @@ resource "aws_autoscaling_policy" "cpu" {
     }
 
     target_value = var.cpu_target
+  }
+
+  # La política del grupo nuevo se crea junto con él; la del anterior se retira con ese grupo.
+  lifecycle {
+    create_before_destroy = true
   }
 }
