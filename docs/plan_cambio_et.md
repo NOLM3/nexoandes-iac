@@ -48,3 +48,8 @@ Declarado antes de ejecutar. Contexto: AWS Academy Learner Lab, cuenta 9438•�
 ## Ensayos posteriores (separados)
 - Demanda: carga del Portal en una instancia, aumento a 3 y retorno a 2, observando hasta 40 min.
 - Falla: una sola falla controlada en la instancia A. Detección, reemplazo por B y /api/check de B por el ALB con versión et.
+
+## Ensayo de demanda E04 (declarado antes de ejecutar)
+- Restricción: el Portal admite un solo ensayo activo y carga solo la instancia receptora (máximo 2 procesos al 70 % de una CPU). En t3.micro (2 vCPU) la receptora llega a ~70 % y la CPU media del grupo de 2 a ~36 % (35,5 % medido en U3), bajo el objetivo de 40 %.
+- Se mantiene la configuración exigida (objetivo 40 %, mínimo 2, máximo 3); sin adaptación autorizada no se modifica.
+- Ensayo e04-demanda: 2 procesos, 70 %, 300 s en la instancia receptora; observación de 40 min. Resultado esperado: media ~36 %, sin aumento automático. Se registra el resultado real sin repetir el control.
