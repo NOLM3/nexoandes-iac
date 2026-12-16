@@ -1,0 +1,21 @@
+{
+    "Min": 2,
+    "Max": 4,
+    "Deseada": 2,
+    "Instancias": [
+        [
+            "i-05b41e9a8e0e2abca",
+            "us-east-1a",
+            "Healthy",
+            "1"
+        ],
+        [
+            "i-0933bf99e1cbeace8",
+            "us-east-1b",
+            "Healthy",
+            "1"
+        ]
+    ]
+}
+i-05b41e9a8e0e2abca	healthy
+i-0933bf99e1cbeace8	healthy
