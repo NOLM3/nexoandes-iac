@@ -1,0 +1,8 @@
+[36;1mecho "build_ref = $BUILD_REF (último commit que cambió: $ARTEFACTO)"[0m
+build_ref = 5c53ffaf1b5f (último commit que cambió: templates/user_data_u3.sh.tpl variables.tf)
+[1m  # module.portal.aws_autoscaling_group.this[0][0m must be [1m[31mreplaced[0m
+[1m  # module.portal.aws_autoscaling_policy.cpu[0][0m must be [1m[31mreplaced[0m
+[1m  # module.portal.aws_cloudwatch_dashboard.this[0m will be updated in-place
+[1m  # module.portal.aws_launch_template.this[0m will be updated in-place
+[1mPlan:[0m [0m2 to add, 2 to change, 2 to destroy.
+With the provided path, there will be 1 file uploaded
