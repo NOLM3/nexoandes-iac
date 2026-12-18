@@ -1,0 +1,57 @@
+Inicio destroy E07 UTC: 2026-12-18T19:09:59Z
+Run destroy: 50368318527
+[1m  # module.network.aws_default_security_group.default[0m will be [1m[31mdestroyed[0m
+[1m  # module.network.aws_internet_gateway.this[0m will be [1m[31mdestroyed[0m
+[1m  # module.network.aws_route_table.public[0m will be [1m[31mdestroyed[0m
+[1m  # module.network.aws_route_table_association.public["a"][0m will be [1m[31mdestroyed[0m
+[1m  # module.network.aws_route_table_association.public["b"][0m will be [1m[31mdestroyed[0m
+[1m  # module.network.aws_subnet.public["a"][0m will be [1m[31mdestroyed[0m
+[1m  # module.network.aws_subnet.public["b"][0m will be [1m[31mdestroyed[0m
+[1m  # module.network.aws_vpc.this[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_autoscaling_group.this[0][0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_autoscaling_policy.cpu[0][0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_cloudwatch_dashboard.this[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_cloudwatch_metric_alarm.destinos_no_saludables[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_launch_template.this[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_lb.this[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_lb_listener.http[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_lb_target_group.this[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_s3_bucket_ownership_controls.control[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_s3_bucket_public_access_block.control[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_s3_bucket_server_side_encryption_configuration.control[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_security_group.alb[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_security_group.web[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_vpc_security_group_egress_rule.alb_to_web[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_vpc_security_group_egress_rule.web_all[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_vpc_security_group_ingress_rule.alb_http[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_vpc_security_group_ingress_rule.web_from_alb[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.terraform_data.control_bucket[0m will be [1m[31mdestroyed[0m
+[1mPlan:[0m [0m0 to add, 0 to change, 26 to destroy.
+[1m  # module.network.aws_default_security_group.default[0m will be [1m[31mdestroyed[0m
+[1m  # module.network.aws_internet_gateway.this[0m will be [1m[31mdestroyed[0m
+[1m  # module.network.aws_route_table.public[0m will be [1m[31mdestroyed[0m
+[1m  # module.network.aws_route_table_association.public["a"][0m will be [1m[31mdestroyed[0m
+[1m  # module.network.aws_route_table_association.public["b"][0m will be [1m[31mdestroyed[0m
+[1m  # module.network.aws_subnet.public["a"][0m will be [1m[31mdestroyed[0m
+[1m  # module.network.aws_subnet.public["b"][0m will be [1m[31mdestroyed[0m
+[1m  # module.network.aws_vpc.this[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_autoscaling_group.this[0][0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_autoscaling_policy.cpu[0][0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_cloudwatch_dashboard.this[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_cloudwatch_metric_alarm.destinos_no_saludables[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_launch_template.this[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_lb.this[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_lb_listener.http[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_lb_target_group.this[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_s3_bucket_ownership_controls.control[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_s3_bucket_public_access_block.control[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_s3_bucket_server_side_encryption_configuration.control[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_security_group.alb[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_security_group.web[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_vpc_security_group_egress_rule.alb_to_web[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_vpc_security_group_egress_rule.web_all[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_vpc_security_group_ingress_rule.alb_http[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.aws_vpc_security_group_ingress_rule.web_from_alb[0m will be [1m[31mdestroyed[0m
+[1m  # module.portal.terraform_data.control_bucket[0m will be [1m[31mdestroyed[0m
+[1mPlan:[0m [0m0 to add, 0 to change, 26 to destroy.
+Destroy complete! Resources: 26 destroyed.[0m

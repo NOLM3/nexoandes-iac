@@ -1,0 +1,9 @@
+Consulta limpieza UTC: 2026-12-18T19:15:25Z
+EC2 no terminadas us-east-1: 0
+EC2 no terminadas us-west-2: 0
+ASG na-: 0
+ALB na-: 0
+Target groups na-: 0
+Launch templates na-: 0
+Buckets:
+nexoandes-tfstate-s6-<cuenta>
