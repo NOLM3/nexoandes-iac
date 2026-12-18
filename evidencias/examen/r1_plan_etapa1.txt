@@ -1,697 +1,697 @@
-[0m[1mmodule.portal.data.aws_caller_identity.current: Reading...[0m[0m
-[0m[1mmodule.portal.data.aws_caller_identity.current: Read complete after 0s [id=943830680153][0m
+module.portal.data.aws_caller_identity.current: Reading...
+module.portal.data.aws_caller_identity.current: Read complete after 0s [id=<cuenta>]
 
 Terraform used the selected providers to generate the following execution
 plan. Resource actions are indicated with the following symbols:
-  [32m+[0m create[0m
+  + create
 
 Terraform will perform the following actions:
 
-[1m  # module.network.aws_default_security_group.default[0m will be created
-[0m  [32m+[0m[0m resource "aws_default_security_group" "default" {
-      [32m+[0m[0m arn                    = (known after apply)
-      [32m+[0m[0m description            = (known after apply)
-      [32m+[0m[0m egress                 = (known after apply)
-      [32m+[0m[0m id                     = (known after apply)
-      [32m+[0m[0m ingress                = (known after apply)
-      [32m+[0m[0m name                   = (known after apply)
-      [32m+[0m[0m name_prefix            = (known after apply)
-      [32m+[0m[0m owner_id               = (known after apply)
-      [32m+[0m[0m region                 = "us-east-1"
-      [32m+[0m[0m revoke_rules_on_delete = false
-      [32m+[0m[0m tags                   = {
-          [32m+[0m[0m "Name" = "na-u2-c50-a006-default-sg"
+  # module.network.aws_default_security_group.default will be created
+  + resource "aws_default_security_group" "default" {
+      + arn                    = (known after apply)
+      + description            = (known after apply)
+      + egress                 = (known after apply)
+      + id                     = (known after apply)
+      + ingress                = (known after apply)
+      + name                   = (known after apply)
+      + name_prefix            = (known after apply)
+      + owner_id               = (known after apply)
+      + region                 = "us-east-1"
+      + revoke_rules_on_delete = false
+      + tags                   = {
+          + "Name" = "na-u2-c50-a006-default-sg"
         }
-      [32m+[0m[0m tags_all               = {
-          [32m+[0m[0m "Name"      = "na-u2-c50-a006-default-sg"
-          [32m+[0m[0m "alumno"    = "a006"
-          [32m+[0m[0m "curso"     = "c50"
-          [32m+[0m[0m "fase"      = "U2"
-          [32m+[0m[0m "proveedor" = "aws"
-          [32m+[0m[0m "proyecto"  = "NexoAndes"
+      + tags_all               = {
+          + "Name"      = "na-u2-c50-a006-default-sg"
+          + "alumno"    = "a006"
+          + "curso"     = "c50"
+          + "fase"      = "U2"
+          + "proveedor" = "aws"
+          + "proyecto"  = "NexoAndes"
         }
-      [32m+[0m[0m vpc_id                 = (known after apply)
+      + vpc_id                 = (known after apply)
     }
 
-[1m  # module.network.aws_internet_gateway.this[0m will be created
-[0m  [32m+[0m[0m resource "aws_internet_gateway" "this" {
-      [32m+[0m[0m arn      = (known after apply)
-      [32m+[0m[0m id       = (known after apply)
-      [32m+[0m[0m owner_id = (known after apply)
-      [32m+[0m[0m region   = "us-east-1"
-      [32m+[0m[0m tags     = {
-          [32m+[0m[0m "Name" = "na-u2-c50-a006-igw"
+  # module.network.aws_internet_gateway.this will be created
+  + resource "aws_internet_gateway" "this" {
+      + arn      = (known after apply)
+      + id       = (known after apply)
+      + owner_id = (known after apply)
+      + region   = "us-east-1"
+      + tags     = {
+          + "Name" = "na-u2-c50-a006-igw"
         }
-      [32m+[0m[0m tags_all = {
-          [32m+[0m[0m "Name"      = "na-u2-c50-a006-igw"
-          [32m+[0m[0m "alumno"    = "a006"
-          [32m+[0m[0m "curso"     = "c50"
-          [32m+[0m[0m "fase"      = "U2"
-          [32m+[0m[0m "proveedor" = "aws"
-          [32m+[0m[0m "proyecto"  = "NexoAndes"
+      + tags_all = {
+          + "Name"      = "na-u2-c50-a006-igw"
+          + "alumno"    = "a006"
+          + "curso"     = "c50"
+          + "fase"      = "U2"
+          + "proveedor" = "aws"
+          + "proyecto"  = "NexoAndes"
         }
-      [32m+[0m[0m vpc_id   = (known after apply)
+      + vpc_id   = (known after apply)
     }
 
-[1m  # module.network.aws_route_table.public[0m will be created
-[0m  [32m+[0m[0m resource "aws_route_table" "public" {
-      [32m+[0m[0m arn              = (known after apply)
-      [32m+[0m[0m id               = (known after apply)
-      [32m+[0m[0m owner_id         = (known after apply)
-      [32m+[0m[0m propagating_vgws = (known after apply)
-      [32m+[0m[0m region           = "us-east-1"
-      [32m+[0m[0m route            = [
-          [32m+[0m[0m {
-              [32m+[0m[0m cidr_block                 = "0.0.0.0/0"
-              [32m+[0m[0m gateway_id                 = (known after apply)
-                [90m# (12 unchanged attributes hidden)[0m[0m
+  # module.network.aws_route_table.public will be created
+  + resource "aws_route_table" "public" {
+      + arn              = (known after apply)
+      + id               = (known after apply)
+      + owner_id         = (known after apply)
+      + propagating_vgws = (known after apply)
+      + region           = "us-east-1"
+      + route            = [
+          + {
+              + cidr_block                 = "0.0.0.0/0"
+              + gateway_id                 = (known after apply)
+                # (12 unchanged attributes hidden)
             },
         ]
-      [32m+[0m[0m tags             = {
-          [32m+[0m[0m "Name" = "na-u2-c50-a006-public-rt"
+      + tags             = {
+          + "Name" = "na-u2-c50-a006-public-rt"
         }
-      [32m+[0m[0m tags_all         = {
-          [32m+[0m[0m "Name"      = "na-u2-c50-a006-public-rt"
-          [32m+[0m[0m "alumno"    = "a006"
-          [32m+[0m[0m "curso"     = "c50"
-          [32m+[0m[0m "fase"      = "U2"
-          [32m+[0m[0m "proveedor" = "aws"
-          [32m+[0m[0m "proyecto"  = "NexoAndes"
+      + tags_all         = {
+          + "Name"      = "na-u2-c50-a006-public-rt"
+          + "alumno"    = "a006"
+          + "curso"     = "c50"
+          + "fase"      = "U2"
+          + "proveedor" = "aws"
+          + "proyecto"  = "NexoAndes"
         }
-      [32m+[0m[0m vpc_id           = (known after apply)
+      + vpc_id           = (known after apply)
     }
 
-[1m  # module.network.aws_route_table_association.public["a"][0m will be created
-[0m  [32m+[0m[0m resource "aws_route_table_association" "public" {
-      [32m+[0m[0m id             = (known after apply)
-      [32m+[0m[0m region         = "us-east-1"
-      [32m+[0m[0m route_table_id = (known after apply)
-      [32m+[0m[0m subnet_id      = (known after apply)
+  # module.network.aws_route_table_association.public["a"] will be created
+  + resource "aws_route_table_association" "public" {
+      + id             = (known after apply)
+      + region         = "us-east-1"
+      + route_table_id = (known after apply)
+      + subnet_id      = (known after apply)
     }
 
-[1m  # module.network.aws_route_table_association.public["b"][0m will be created
-[0m  [32m+[0m[0m resource "aws_route_table_association" "public" {
-      [32m+[0m[0m id             = (known after apply)
-      [32m+[0m[0m region         = "us-east-1"
-      [32m+[0m[0m route_table_id = (known after apply)
-      [32m+[0m[0m subnet_id      = (known after apply)
+  # module.network.aws_route_table_association.public["b"] will be created
+  + resource "aws_route_table_association" "public" {
+      + id             = (known after apply)
+      + region         = "us-east-1"
+      + route_table_id = (known after apply)
+      + subnet_id      = (known after apply)
     }
 
-[1m  # module.network.aws_subnet.public["a"][0m will be created
-[0m  [32m+[0m[0m resource "aws_subnet" "public" {
-      [32m+[0m[0m arn                                            = (known after apply)
-      [32m+[0m[0m assign_ipv6_address_on_creation                = false
-      [32m+[0m[0m availability_zone                              = "us-east-1a"
-      [32m+[0m[0m availability_zone_id                           = (known after apply)
-      [32m+[0m[0m cidr_block                                     = "10.6.10.0/24"
-      [32m+[0m[0m enable_dns64                                   = false
-      [32m+[0m[0m enable_resource_name_dns_a_record_on_launch    = false
-      [32m+[0m[0m enable_resource_name_dns_aaaa_record_on_launch = false
-      [32m+[0m[0m id                                             = (known after apply)
-      [32m+[0m[0m ipv6_cidr_block                                = (known after apply)
-      [32m+[0m[0m ipv6_cidr_block_association_id                 = (known after apply)
-      [32m+[0m[0m ipv6_native                                    = false
-      [32m+[0m[0m map_public_ip_on_launch                        = true
-      [32m+[0m[0m owner_id                                       = (known after apply)
-      [32m+[0m[0m private_dns_hostname_type_on_launch            = (known after apply)
-      [32m+[0m[0m region                                         = "us-east-1"
-      [32m+[0m[0m tags                                           = {
-          [32m+[0m[0m "Name" = "na-u2-c50-a006-subnet-a"
+  # module.network.aws_subnet.public["a"] will be created
+  + resource "aws_subnet" "public" {
+      + arn                                            = (known after apply)
+      + assign_ipv6_address_on_creation                = false
+      + availability_zone                              = "us-east-1a"
+      + availability_zone_id                           = (known after apply)
+      + cidr_block                                     = "10.6.10.0/24"
+      + enable_dns64                                   = false
+      + enable_resource_name_dns_a_record_on_launch    = false
+      + enable_resource_name_dns_aaaa_record_on_launch = false
+      + id                                             = (known after apply)
+      + ipv6_cidr_block                                = (known after apply)
+      + ipv6_cidr_block_association_id                 = (known after apply)
+      + ipv6_native                                    = false
+      + map_public_ip_on_launch                        = true
+      + owner_id                                       = (known after apply)
+      + private_dns_hostname_type_on_launch            = (known after apply)
+      + region                                         = "us-east-1"
+      + tags                                           = {
+          + "Name" = "na-u2-c50-a006-subnet-a"
         }
-      [32m+[0m[0m tags_all                                       = {
-          [32m+[0m[0m "Name"      = "na-u2-c50-a006-subnet-a"
-          [32m+[0m[0m "alumno"    = "a006"
-          [32m+[0m[0m "curso"     = "c50"
-          [32m+[0m[0m "fase"      = "U2"
-          [32m+[0m[0m "proveedor" = "aws"
-          [32m+[0m[0m "proyecto"  = "NexoAndes"
+      + tags_all                                       = {
+          + "Name"      = "na-u2-c50-a006-subnet-a"
+          + "alumno"    = "a006"
+          + "curso"     = "c50"
+          + "fase"      = "U2"
+          + "proveedor" = "aws"
+          + "proyecto"  = "NexoAndes"
         }
-      [32m+[0m[0m vpc_id                                         = (known after apply)
+      + vpc_id                                         = (known after apply)
     }
 
-[1m  # module.network.aws_subnet.public["b"][0m will be created
-[0m  [32m+[0m[0m resource "aws_subnet" "public" {
-      [32m+[0m[0m arn                                            = (known after apply)
-      [32m+[0m[0m assign_ipv6_address_on_creation                = false
-      [32m+[0m[0m availability_zone                              = "us-east-1b"
-      [32m+[0m[0m availability_zone_id                           = (known after apply)
-      [32m+[0m[0m cidr_block                                     = "10.6.20.0/24"
-      [32m+[0m[0m enable_dns64                                   = false
-      [32m+[0m[0m enable_resource_name_dns_a_record_on_launch    = false
-      [32m+[0m[0m enable_resource_name_dns_aaaa_record_on_launch = false
-      [32m+[0m[0m id                                             = (known after apply)
-      [32m+[0m[0m ipv6_cidr_block                                = (known after apply)
-      [32m+[0m[0m ipv6_cidr_block_association_id                 = (known after apply)
-      [32m+[0m[0m ipv6_native                                    = false
-      [32m+[0m[0m map_public_ip_on_launch                        = true
-      [32m+[0m[0m owner_id                                       = (known after apply)
-      [32m+[0m[0m private_dns_hostname_type_on_launch            = (known after apply)
-      [32m+[0m[0m region                                         = "us-east-1"
-      [32m+[0m[0m tags                                           = {
-          [32m+[0m[0m "Name" = "na-u2-c50-a006-subnet-b"
+  # module.network.aws_subnet.public["b"] will be created
+  + resource "aws_subnet" "public" {
+      + arn                                            = (known after apply)
+      + assign_ipv6_address_on_creation                = false
+      + availability_zone                              = "us-east-1b"
+      + availability_zone_id                           = (known after apply)
+      + cidr_block                                     = "10.6.20.0/24"
+      + enable_dns64                                   = false
+      + enable_resource_name_dns_a_record_on_launch    = false
+      + enable_resource_name_dns_aaaa_record_on_launch = false
+      + id                                             = (known after apply)
+      + ipv6_cidr_block                                = (known after apply)
+      + ipv6_cidr_block_association_id                 = (known after apply)
+      + ipv6_native                                    = false
+      + map_public_ip_on_launch                        = true
+      + owner_id                                       = (known after apply)
+      + private_dns_hostname_type_on_launch            = (known after apply)
+      + region                                         = "us-east-1"
+      + tags                                           = {
+          + "Name" = "na-u2-c50-a006-subnet-b"
         }
-      [32m+[0m[0m tags_all                                       = {
-          [32m+[0m[0m "Name"      = "na-u2-c50-a006-subnet-b"
-          [32m+[0m[0m "alumno"    = "a006"
-          [32m+[0m[0m "curso"     = "c50"
-          [32m+[0m[0m "fase"      = "U2"
-          [32m+[0m[0m "proveedor" = "aws"
-          [32m+[0m[0m "proyecto"  = "NexoAndes"
+      + tags_all                                       = {
+          + "Name"      = "na-u2-c50-a006-subnet-b"
+          + "alumno"    = "a006"
+          + "curso"     = "c50"
+          + "fase"      = "U2"
+          + "proveedor" = "aws"
+          + "proyecto"  = "NexoAndes"
         }
-      [32m+[0m[0m vpc_id                                         = (known after apply)
+      + vpc_id                                         = (known after apply)
     }
 
-[1m  # module.network.aws_vpc.this[0m will be created
-[0m  [32m+[0m[0m resource "aws_vpc" "this" {
-      [32m+[0m[0m arn                                  = (known after apply)
-      [32m+[0m[0m cidr_block                           = "10.6.0.0/16"
-      [32m+[0m[0m default_network_acl_id               = (known after apply)
-      [32m+[0m[0m default_route_table_id               = (known after apply)
-      [32m+[0m[0m default_security_group_id            = (known after apply)
-      [32m+[0m[0m dhcp_options_id                      = (known after apply)
-      [32m+[0m[0m enable_dns_hostnames                 = true
-      [32m+[0m[0m enable_dns_support                   = true
-      [32m+[0m[0m enable_network_address_usage_metrics = (known after apply)
-      [32m+[0m[0m id                                   = (known after apply)
-      [32m+[0m[0m instance_tenancy                     = "default"
-      [32m+[0m[0m ipv6_association_id                  = (known after apply)
-      [32m+[0m[0m ipv6_cidr_block                      = (known after apply)
-      [32m+[0m[0m ipv6_cidr_block_network_border_group = (known after apply)
-      [32m+[0m[0m main_route_table_id                  = (known after apply)
-      [32m+[0m[0m owner_id                             = (known after apply)
-      [32m+[0m[0m region                               = "us-east-1"
-      [32m+[0m[0m tags                                 = {
-          [32m+[0m[0m "Name" = "na-u2-c50-a006-vpc"
+  # module.network.aws_vpc.this will be created
+  + resource "aws_vpc" "this" {
+      + arn                                  = (known after apply)
+      + cidr_block                           = "10.6.0.0/16"
+      + default_network_acl_id               = (known after apply)
+      + default_route_table_id               = (known after apply)
+      + default_security_group_id            = (known after apply)
+      + dhcp_options_id                      = (known after apply)
+      + enable_dns_hostnames                 = true
+      + enable_dns_support                   = true
+      + enable_network_address_usage_metrics = (known after apply)
+      + id                                   = (known after apply)
+      + instance_tenancy                     = "default"
+      + ipv6_association_id                  = (known after apply)
+      + ipv6_cidr_block                      = (known after apply)
+      + ipv6_cidr_block_network_border_group = (known after apply)
+      + main_route_table_id                  = (known after apply)
+      + owner_id                             = (known after apply)
+      + region                               = "us-east-1"
+      + tags                                 = {
+          + "Name" = "na-u2-c50-a006-vpc"
         }
-      [32m+[0m[0m tags_all                             = {
-          [32m+[0m[0m "Name"      = "na-u2-c50-a006-vpc"
-          [32m+[0m[0m "alumno"    = "a006"
-          [32m+[0m[0m "curso"     = "c50"
-          [32m+[0m[0m "fase"      = "U2"
-          [32m+[0m[0m "proveedor" = "aws"
-          [32m+[0m[0m "proyecto"  = "NexoAndes"
+      + tags_all                             = {
+          + "Name"      = "na-u2-c50-a006-vpc"
+          + "alumno"    = "a006"
+          + "curso"     = "c50"
+          + "fase"      = "U2"
+          + "proveedor" = "aws"
+          + "proyecto"  = "NexoAndes"
         }
     }
 
-[1m  # module.portal.aws_cloudwatch_dashboard.this[0m will be created
-[0m  [32m+[0m[0m resource "aws_cloudwatch_dashboard" "this" {
-      [32m+[0m[0m dashboard_arn  = (known after apply)
-      [32m+[0m[0m dashboard_body = (known after apply)
-      [32m+[0m[0m dashboard_name = "na-u3-c50-a006-panel"
-      [32m+[0m[0m id             = (known after apply)
-      [32m+[0m[0m region         = "us-east-1"
+  # module.portal.aws_cloudwatch_dashboard.this will be created
+  + resource "aws_cloudwatch_dashboard" "this" {
+      + dashboard_arn  = (known after apply)
+      + dashboard_body = (known after apply)
+      + dashboard_name = "na-u3-c50-a006-panel"
+      + id             = (known after apply)
+      + region         = "us-east-1"
     }
 
-[1m  # module.portal.aws_cloudwatch_metric_alarm.destinos_no_saludables[0m will be created
-[0m  [32m+[0m[0m resource "aws_cloudwatch_metric_alarm" "destinos_no_saludables" {
-      [32m+[0m[0m actions_enabled                       = false
-      [32m+[0m[0m alarm_description                     = "Informativa: al menos un destino del target group no responde 200 en /health. Sin acciones."
-      [32m+[0m[0m alarm_name                            = "na-u3-c50-a006-alarm-destinos-no-saludables"
-      [32m+[0m[0m arn                                   = (known after apply)
-      [32m+[0m[0m comparison_operator                   = "GreaterThanThreshold"
-      [32m+[0m[0m dimensions                            = (known after apply)
-      [32m+[0m[0m evaluate_low_sample_count_percentiles = (known after apply)
-      [32m+[0m[0m evaluation_periods                    = 1
-      [32m+[0m[0m id                                    = (known after apply)
-      [32m+[0m[0m metric_name                           = "UnHealthyHostCount"
-      [32m+[0m[0m namespace                             = "AWS/ApplicationELB"
-      [32m+[0m[0m period                                = 60
-      [32m+[0m[0m region                                = "us-east-1"
-      [32m+[0m[0m statistic                             = "Maximum"
-      [32m+[0m[0m tags                                  = {
-          [32m+[0m[0m "alumno"    = "a006"
-          [32m+[0m[0m "curso"     = "c50"
-          [32m+[0m[0m "fase"      = "U3"
-          [32m+[0m[0m "proveedor" = "aws"
-          [32m+[0m[0m "proyecto"  = "NexoAndes"
+  # module.portal.aws_cloudwatch_metric_alarm.destinos_no_saludables will be created
+  + resource "aws_cloudwatch_metric_alarm" "destinos_no_saludables" {
+      + actions_enabled                       = false
+      + alarm_description                     = "Informativa: al menos un destino del target group no responde 200 en /health. Sin acciones."
+      + alarm_name                            = "na-u3-c50-a006-alarm-destinos-no-saludables"
+      + arn                                   = (known after apply)
+      + comparison_operator                   = "GreaterThanThreshold"
+      + dimensions                            = (known after apply)
+      + evaluate_low_sample_count_percentiles = (known after apply)
+      + evaluation_periods                    = 1
+      + id                                    = (known after apply)
+      + metric_name                           = "UnHealthyHostCount"
+      + namespace                             = "AWS/ApplicationELB"
+      + period                                = 60
+      + region                                = "us-east-1"
+      + statistic                             = "Maximum"
+      + tags                                  = {
+          + "alumno"    = "a006"
+          + "curso"     = "c50"
+          + "fase"      = "U3"
+          + "proveedor" = "aws"
+          + "proyecto"  = "NexoAndes"
         }
-      [32m+[0m[0m tags_all                              = {
-          [32m+[0m[0m "alumno"    = "a006"
-          [32m+[0m[0m "curso"     = "c50"
-          [32m+[0m[0m "fase"      = "U3"
-          [32m+[0m[0m "proveedor" = "aws"
-          [32m+[0m[0m "proyecto"  = "NexoAndes"
+      + tags_all                              = {
+          + "alumno"    = "a006"
+          + "curso"     = "c50"
+          + "fase"      = "U3"
+          + "proveedor" = "aws"
+          + "proyecto"  = "NexoAndes"
         }
-      [32m+[0m[0m threshold                             = 0
-      [32m+[0m[0m treat_missing_data                    = "notBreaching"
+      + threshold                             = 0
+      + treat_missing_data                    = "notBreaching"
     }
 
-[1m  # module.portal.aws_launch_template.this[0m will be created
-[0m  [32m+[0m[0m resource "aws_launch_template" "this" {
-      [32m+[0m[0m arn                    = (known after apply)
-      [32m+[0m[0m default_version        = (known after apply)
-      [32m+[0m[0m description            = "Portal U3 v1 build 94daaa192fc9"
-      [32m+[0m[0m id                     = (known after apply)
-      [32m+[0m[0m image_id               = "ami-014035e58e83d7505"
-      [32m+[0m[0m instance_type          = "t3.micro"
-      [32m+[0m[0m latest_version         = (known after apply)
-      [32m+[0m[0m name                   = "na-u2-c50-a006-lt"
-      [32m+[0m[0m name_prefix            = (known after apply)
-      [32m+[0m[0m region                 = "us-east-1"
-      [32m+[0m[0m tags                   = {
-          [32m+[0m[0m "Name" = "na-u2-c50-a006-lt"
+  # module.portal.aws_launch_template.this will be created
+  + resource "aws_launch_template" "this" {
+      + arn                    = (known after apply)
+      + default_version        = (known after apply)
+      + description            = "Portal U3 v1 build 94daaa192fc9"
+      + id                     = (known after apply)
+      + image_id               = "ami-014035e58e83d7505"
+      + instance_type          = "t3.micro"
+      + latest_version         = (known after apply)
+      + name                   = "na-u2-c50-a006-lt"
+      + name_prefix            = (known after apply)
+      + region                 = "us-east-1"
+      + tags                   = {
+          + "Name" = "na-u2-c50-a006-lt"
         }
-      [32m+[0m[0m tags_all               = {
-          [32m+[0m[0m "Name"      = "na-u2-c50-a006-lt"
-          [32m+[0m[0m "alumno"    = "a006"
-          [32m+[0m[0m "curso"     = "c50"
-          [32m+[0m[0m "fase"      = "U2"
-          [32m+[0m[0m "proveedor" = "aws"
-          [32m+[0m[0m "proyecto"  = "NexoAndes"
+      + tags_all               = {
+          + "Name"      = "na-u2-c50-a006-lt"
+          + "alumno"    = "a006"
+          + "curso"     = "c50"
+          + "fase"      = "U2"
+          + "proveedor" = "aws"
+          + "proyecto"  = "NexoAndes"
         }
-      [32m+[0m[0m update_default_version = true
-      [32m+[0m[0m user_data              = (known after apply)
-      [32m+[0m[0m vpc_security_group_ids = (known after apply)
+      + update_default_version = true
+      + user_data              = (known after apply)
+      + vpc_security_group_ids = (known after apply)
 
-      [32m+[0m[0m block_device_mappings {
-          [32m+[0m[0m device_name = "/dev/sda1"
+      + block_device_mappings {
+          + device_name = "/dev/sda1"
 
-          [32m+[0m[0m ebs {
-              [32m+[0m[0m delete_on_termination      = "true"
-              [32m+[0m[0m encrypted                  = "true"
-              [32m+[0m[0m iops                       = (known after apply)
-              [32m+[0m[0m throughput                 = (known after apply)
-              [32m+[0m[0m volume_initialization_rate = (known after apply)
-              [32m+[0m[0m volume_size                = (known after apply)
-              [32m+[0m[0m volume_type                = "gp3"
+          + ebs {
+              + delete_on_termination      = "true"
+              + encrypted                  = "true"
+              + iops                       = (known after apply)
+              + throughput                 = (known after apply)
+              + volume_initialization_rate = (known after apply)
+              + volume_size                = (known after apply)
+              + volume_type                = "gp3"
             }
         }
 
-      [32m+[0m[0m iam_instance_profile {
-          [32m+[0m[0m name = "LabInstanceProfile"
+      + iam_instance_profile {
+          + name = "LabInstanceProfile"
         }
 
-      [32m+[0m[0m metadata_options {
-          [32m+[0m[0m http_endpoint               = "enabled"
-          [32m+[0m[0m http_protocol_ipv6          = (known after apply)
-          [32m+[0m[0m http_put_response_hop_limit = 1
-          [32m+[0m[0m http_tokens                 = "required"
-          [32m+[0m[0m instance_metadata_tags      = (known after apply)
+      + metadata_options {
+          + http_endpoint               = "enabled"
+          + http_protocol_ipv6          = (known after apply)
+          + http_put_response_hop_limit = 1
+          + http_tokens                 = "required"
+          + instance_metadata_tags      = (known after apply)
         }
 
-      [32m+[0m[0m monitoring {
-          [32m+[0m[0m enabled = true
+      + monitoring {
+          + enabled = true
         }
 
-      [32m+[0m[0m tag_specifications {
-          [32m+[0m[0m resource_type = "instance"
-          [32m+[0m[0m tags          = {
-              [32m+[0m[0m "Name"      = "na-u3-c50-a006-portal"
-              [32m+[0m[0m "alumno"    = "a006"
-              [32m+[0m[0m "build"     = "94daaa192fc9"
-              [32m+[0m[0m "curso"     = "c50"
-              [32m+[0m[0m "fase"      = "U3"
-              [32m+[0m[0m "proveedor" = "aws"
-              [32m+[0m[0m "proyecto"  = "NexoAndes"
-              [32m+[0m[0m "version"   = "v1"
+      + tag_specifications {
+          + resource_type = "instance"
+          + tags          = {
+              + "Name"      = "na-u3-c50-a006-portal"
+              + "alumno"    = "a006"
+              + "build"     = "94daaa192fc9"
+              + "curso"     = "c50"
+              + "fase"      = "U3"
+              + "proveedor" = "aws"
+              + "proyecto"  = "NexoAndes"
+              + "version"   = "v1"
             }
         }
-      [32m+[0m[0m tag_specifications {
-          [32m+[0m[0m resource_type = "volume"
-          [32m+[0m[0m tags          = {
-              [32m+[0m[0m "Name"      = "na-u3-c50-a006-portal-disk"
-              [32m+[0m[0m "alumno"    = "a006"
-              [32m+[0m[0m "curso"     = "c50"
-              [32m+[0m[0m "fase"      = "U3"
-              [32m+[0m[0m "proveedor" = "aws"
-              [32m+[0m[0m "proyecto"  = "NexoAndes"
-            }
-        }
-    }
-
-[1m  # module.portal.aws_lb.this[0m will be created
-[0m  [32m+[0m[0m resource "aws_lb" "this" {
-      [32m+[0m[0m arn                                                          = (known after apply)
-      [32m+[0m[0m arn_suffix                                                   = (known after apply)
-      [32m+[0m[0m client_keep_alive                                            = 3600
-      [32m+[0m[0m desync_mitigation_mode                                       = "defensive"
-      [32m+[0m[0m dns_name                                                     = (known after apply)
-      [32m+[0m[0m drop_invalid_header_fields                                   = true
-      [32m+[0m[0m enable_deletion_protection                                   = false
-      [32m+[0m[0m enable_http2                                                 = true
-      [32m+[0m[0m enable_prefix_for_ipv6_source_nat                            = (known after apply)
-      [32m+[0m[0m enable_tls_version_and_cipher_suite_headers                  = false
-      [32m+[0m[0m enable_waf_fail_open                                         = false
-      [32m+[0m[0m enable_xff_client_port                                       = false
-      [32m+[0m[0m enable_zonal_shift                                           = false
-      [32m+[0m[0m enforce_security_group_inbound_rules_on_private_link_traffic = (known after apply)
-      [32m+[0m[0m id                                                           = (known after apply)
-      [32m+[0m[0m idle_timeout                                                 = 60
-      [32m+[0m[0m internal                                                     = false
-      [32m+[0m[0m ip_address_type                                              = (known after apply)
-      [32m+[0m[0m load_balancer_type                                           = "application"
-      [32m+[0m[0m name                                                         = "na-u2-c50-a006-alb"
-      [32m+[0m[0m name_prefix                                                  = (known after apply)
-      [32m+[0m[0m preserve_host_header                                         = false
-      [32m+[0m[0m region                                                       = "us-east-1"
-      [32m+[0m[0m secondary_ips_auto_assigned_per_subnet                       = (known after apply)
-      [32m+[0m[0m security_groups                                              = (known after apply)
-      [32m+[0m[0m subnets                                                      = (known after apply)
-      [32m+[0m[0m tags                                                         = {
-          [32m+[0m[0m "Name" = "na-u2-c50-a006-alb"
-        }
-      [32m+[0m[0m tags_all                                                     = {
-          [32m+[0m[0m "Name"      = "na-u2-c50-a006-alb"
-          [32m+[0m[0m "alumno"    = "a006"
-          [32m+[0m[0m "curso"     = "c50"
-          [32m+[0m[0m "fase"      = "U2"
-          [32m+[0m[0m "proveedor" = "aws"
-          [32m+[0m[0m "proyecto"  = "NexoAndes"
-        }
-      [32m+[0m[0m vpc_id                                                       = (known after apply)
-      [32m+[0m[0m xff_header_processing_mode                                   = "append"
-      [32m+[0m[0m zone_id                                                      = (known after apply)
-
-      [32m+[0m[0m subnet_mapping (known after apply)
-    }
-
-[1m  # module.portal.aws_lb_listener.http[0m will be created
-[0m  [32m+[0m[0m resource "aws_lb_listener" "http" {
-      [32m+[0m[0m arn                                                                   = (known after apply)
-      [32m+[0m[0m id                                                                    = (known after apply)
-      [32m+[0m[0m load_balancer_arn                                                     = (known after apply)
-      [32m+[0m[0m port                                                                  = 80
-      [32m+[0m[0m protocol                                                              = "HTTP"
-      [32m+[0m[0m region                                                                = "us-east-1"
-      [32m+[0m[0m routing_http_request_x_amzn_mtls_clientcert_header_name               = (known after apply)
-      [32m+[0m[0m routing_http_request_x_amzn_mtls_clientcert_issuer_header_name        = (known after apply)
-      [32m+[0m[0m routing_http_request_x_amzn_mtls_clientcert_leaf_header_name          = (known after apply)
-      [32m+[0m[0m routing_http_request_x_amzn_mtls_clientcert_serial_number_header_name = (known after apply)
-      [32m+[0m[0m routing_http_request_x_amzn_mtls_clientcert_subject_header_name       = (known after apply)
-      [32m+[0m[0m routing_http_request_x_amzn_mtls_clientcert_validity_header_name      = (known after apply)
-      [32m+[0m[0m routing_http_request_x_amzn_tls_cipher_suite_header_name              = (known after apply)
-      [32m+[0m[0m routing_http_request_x_amzn_tls_version_header_name                   = (known after apply)
-      [32m+[0m[0m routing_http_response_access_control_allow_credentials_header_value   = (known after apply)
-      [32m+[0m[0m routing_http_response_access_control_allow_headers_header_value       = (known after apply)
-      [32m+[0m[0m routing_http_response_access_control_allow_methods_header_value       = (known after apply)
-      [32m+[0m[0m routing_http_response_access_control_allow_origin_header_value        = (known after apply)
-      [32m+[0m[0m routing_http_response_access_control_expose_headers_header_value      = (known after apply)
-      [32m+[0m[0m routing_http_response_access_control_max_age_header_value             = (known after apply)
-      [32m+[0m[0m routing_http_response_content_security_policy_header_value            = (known after apply)
-      [32m+[0m[0m routing_http_response_server_enabled                                  = (known after apply)
-      [32m+[0m[0m routing_http_response_strict_transport_security_header_value          = (known after apply)
-      [32m+[0m[0m routing_http_response_x_content_type_options_header_value             = (known after apply)
-      [32m+[0m[0m routing_http_response_x_frame_options_header_value                    = (known after apply)
-      [32m+[0m[0m ssl_policy                                                            = (known after apply)
-      [32m+[0m[0m tags_all                                                              = {
-          [32m+[0m[0m "alumno"    = "a006"
-          [32m+[0m[0m "curso"     = "c50"
-          [32m+[0m[0m "fase"      = "U2"
-          [32m+[0m[0m "proveedor" = "aws"
-          [32m+[0m[0m "proyecto"  = "NexoAndes"
-        }
-      [32m+[0m[0m tcp_idle_timeout_seconds                                              = (known after apply)
-
-      [32m+[0m[0m default_action {
-          [32m+[0m[0m order            = (known after apply)
-          [32m+[0m[0m target_group_arn = (known after apply)
-          [32m+[0m[0m type             = "forward"
-        }
-
-      [32m+[0m[0m mutual_authentication (known after apply)
-    }
-
-[1m  # module.portal.aws_lb_target_group.this[0m will be created
-[0m  [32m+[0m[0m resource "aws_lb_target_group" "this" {
-      [32m+[0m[0m arn                                = (known after apply)
-      [32m+[0m[0m arn_suffix                         = (known after apply)
-      [32m+[0m[0m connection_termination             = (known after apply)
-      [32m+[0m[0m deregistration_delay               = "30"
-      [32m+[0m[0m id                                 = (known after apply)
-      [32m+[0m[0m ip_address_type                    = (known after apply)
-      [32m+[0m[0m lambda_multi_value_headers_enabled = false
-      [32m+[0m[0m load_balancer_arns                 = (known after apply)
-      [32m+[0m[0m load_balancing_algorithm_type      = (known after apply)
-      [32m+[0m[0m load_balancing_anomaly_mitigation  = (known after apply)
-      [32m+[0m[0m load_balancing_cross_zone_enabled  = (known after apply)
-      [32m+[0m[0m name                               = "na-u2-c50-a006-tg"
-      [32m+[0m[0m name_prefix                        = (known after apply)
-      [32m+[0m[0m port                               = 80
-      [32m+[0m[0m preserve_client_ip                 = (known after apply)
-      [32m+[0m[0m protocol                           = "HTTP"
-      [32m+[0m[0m protocol_version                   = (known after apply)
-      [32m+[0m[0m proxy_protocol_v2                  = false
-      [32m+[0m[0m region                             = "us-east-1"
-      [32m+[0m[0m slow_start                         = 0
-      [32m+[0m[0m tags                               = {
-          [32m+[0m[0m "Name" = "na-u2-c50-a006-tg"
-        }
-      [32m+[0m[0m tags_all                           = {
-          [32m+[0m[0m "Name"      = "na-u2-c50-a006-tg"
-          [32m+[0m[0m "alumno"    = "a006"
-          [32m+[0m[0m "curso"     = "c50"
-          [32m+[0m[0m "fase"      = "U2"
-          [32m+[0m[0m "proveedor" = "aws"
-          [32m+[0m[0m "proyecto"  = "NexoAndes"
-        }
-      [32m+[0m[0m target_type                        = "instance"
-      [32m+[0m[0m vpc_id                             = (known after apply)
-
-      [32m+[0m[0m health_check {
-          [32m+[0m[0m enabled             = true
-          [32m+[0m[0m healthy_threshold   = 2
-          [32m+[0m[0m interval            = 10
-          [32m+[0m[0m matcher             = "200"
-          [32m+[0m[0m path                = "/health"
-          [32m+[0m[0m port                = "traffic-port"
-          [32m+[0m[0m protocol            = "HTTP"
-          [32m+[0m[0m timeout             = 5
-          [32m+[0m[0m unhealthy_threshold = 2
-        }
-
-      [32m+[0m[0m stickiness (known after apply)
-
-      [32m+[0m[0m target_failover (known after apply)
-
-      [32m+[0m[0m target_group_health (known after apply)
-
-      [32m+[0m[0m target_health_state (known after apply)
-    }
-
-[1m  # module.portal.aws_s3_bucket_ownership_controls.control[0m will be created
-[0m  [32m+[0m[0m resource "aws_s3_bucket_ownership_controls" "control" {
-      [32m+[0m[0m bucket = (known after apply)
-      [32m+[0m[0m id     = (known after apply)
-      [32m+[0m[0m region = "us-east-1"
-
-      [32m+[0m[0m rule {
-          [32m+[0m[0m object_ownership = "BucketOwnerEnforced"
-        }
-    }
-
-[1m  # module.portal.aws_s3_bucket_public_access_block.control[0m will be created
-[0m  [32m+[0m[0m resource "aws_s3_bucket_public_access_block" "control" {
-      [32m+[0m[0m block_public_acls       = true
-      [32m+[0m[0m block_public_policy     = true
-      [32m+[0m[0m bucket                  = (known after apply)
-      [32m+[0m[0m id                      = (known after apply)
-      [32m+[0m[0m ignore_public_acls      = true
-      [32m+[0m[0m region                  = "us-east-1"
-      [32m+[0m[0m restrict_public_buckets = true
-    }
-
-[1m  # module.portal.aws_s3_bucket_server_side_encryption_configuration.control[0m will be created
-[0m  [32m+[0m[0m resource "aws_s3_bucket_server_side_encryption_configuration" "control" {
-      [32m+[0m[0m bucket = (known after apply)
-      [32m+[0m[0m id     = (known after apply)
-      [32m+[0m[0m region = "us-east-1"
-
-      [32m+[0m[0m rule {
-          [32m+[0m[0m blocked_encryption_types = (known after apply)
-          [32m+[0m[0m bucket_key_enabled       = (known after apply)
-
-          [32m+[0m[0m apply_server_side_encryption_by_default {
-              [32m+[0m[0m kms_master_key_id = (known after apply)
-              [32m+[0m[0m sse_algorithm     = "AES256"
+      + tag_specifications {
+          + resource_type = "volume"
+          + tags          = {
+              + "Name"      = "na-u3-c50-a006-portal-disk"
+              + "alumno"    = "a006"
+              + "curso"     = "c50"
+              + "fase"      = "U3"
+              + "proveedor" = "aws"
+              + "proyecto"  = "NexoAndes"
             }
         }
     }
 
-[1m  # module.portal.aws_security_group.alb[0m will be created
-[0m  [32m+[0m[0m resource "aws_security_group" "alb" {
-      [32m+[0m[0m arn                    = (known after apply)
-      [32m+[0m[0m description            = "HTTP publico hacia el ALB del Portal."
-      [32m+[0m[0m egress                 = (known after apply)
-      [32m+[0m[0m id                     = (known after apply)
-      [32m+[0m[0m ingress                = (known after apply)
-      [32m+[0m[0m name                   = (known after apply)
-      [32m+[0m[0m name_prefix            = "na-u2-c50-a006-alb-"
-      [32m+[0m[0m owner_id               = (known after apply)
-      [32m+[0m[0m region                 = "us-east-1"
-      [32m+[0m[0m revoke_rules_on_delete = false
-      [32m+[0m[0m tags                   = {
-          [32m+[0m[0m "Name" = "na-u2-c50-a006-alb-sg"
+  # module.portal.aws_lb.this will be created
+  + resource "aws_lb" "this" {
+      + arn                                                          = (known after apply)
+      + arn_suffix                                                   = (known after apply)
+      + client_keep_alive                                            = 3600
+      + desync_mitigation_mode                                       = "defensive"
+      + dns_name                                                     = (known after apply)
+      + drop_invalid_header_fields                                   = true
+      + enable_deletion_protection                                   = false
+      + enable_http2                                                 = true
+      + enable_prefix_for_ipv6_source_nat                            = (known after apply)
+      + enable_tls_version_and_cipher_suite_headers                  = false
+      + enable_waf_fail_open                                         = false
+      + enable_xff_client_port                                       = false
+      + enable_zonal_shift                                           = false
+      + enforce_security_group_inbound_rules_on_private_link_traffic = (known after apply)
+      + id                                                           = (known after apply)
+      + idle_timeout                                                 = 60
+      + internal                                                     = false
+      + ip_address_type                                              = (known after apply)
+      + load_balancer_type                                           = "application"
+      + name                                                         = "na-u2-c50-a006-alb"
+      + name_prefix                                                  = (known after apply)
+      + preserve_host_header                                         = false
+      + region                                                       = "us-east-1"
+      + secondary_ips_auto_assigned_per_subnet                       = (known after apply)
+      + security_groups                                              = (known after apply)
+      + subnets                                                      = (known after apply)
+      + tags                                                         = {
+          + "Name" = "na-u2-c50-a006-alb"
         }
-      [32m+[0m[0m tags_all               = {
-          [32m+[0m[0m "Name"      = "na-u2-c50-a006-alb-sg"
-          [32m+[0m[0m "alumno"    = "a006"
-          [32m+[0m[0m "curso"     = "c50"
-          [32m+[0m[0m "fase"      = "U2"
-          [32m+[0m[0m "proveedor" = "aws"
-          [32m+[0m[0m "proyecto"  = "NexoAndes"
+      + tags_all                                                     = {
+          + "Name"      = "na-u2-c50-a006-alb"
+          + "alumno"    = "a006"
+          + "curso"     = "c50"
+          + "fase"      = "U2"
+          + "proveedor" = "aws"
+          + "proyecto"  = "NexoAndes"
         }
-      [32m+[0m[0m vpc_id                 = (known after apply)
+      + vpc_id                                                       = (known after apply)
+      + xff_header_processing_mode                                   = "append"
+      + zone_id                                                      = (known after apply)
+
+      + subnet_mapping (known after apply)
     }
 
-[1m  # module.portal.aws_security_group.web[0m will be created
-[0m  [32m+[0m[0m resource "aws_security_group" "web" {
-      [32m+[0m[0m arn                    = (known after apply)
-      [32m+[0m[0m description            = "HTTP hacia las instancias, solo desde el ALB."
-      [32m+[0m[0m egress                 = (known after apply)
-      [32m+[0m[0m id                     = (known after apply)
-      [32m+[0m[0m ingress                = (known after apply)
-      [32m+[0m[0m name                   = (known after apply)
-      [32m+[0m[0m name_prefix            = "na-u2-c50-a006-web-"
-      [32m+[0m[0m owner_id               = (known after apply)
-      [32m+[0m[0m region                 = "us-east-1"
-      [32m+[0m[0m revoke_rules_on_delete = false
-      [32m+[0m[0m tags                   = {
-          [32m+[0m[0m "Name" = "na-u2-c50-a006-web-sg"
+  # module.portal.aws_lb_listener.http will be created
+  + resource "aws_lb_listener" "http" {
+      + arn                                                                   = (known after apply)
+      + id                                                                    = (known after apply)
+      + load_balancer_arn                                                     = (known after apply)
+      + port                                                                  = 80
+      + protocol                                                              = "HTTP"
+      + region                                                                = "us-east-1"
+      + routing_http_request_x_amzn_mtls_clientcert_header_name               = (known after apply)
+      + routing_http_request_x_amzn_mtls_clientcert_issuer_header_name        = (known after apply)
+      + routing_http_request_x_amzn_mtls_clientcert_leaf_header_name          = (known after apply)
+      + routing_http_request_x_amzn_mtls_clientcert_serial_number_header_name = (known after apply)
+      + routing_http_request_x_amzn_mtls_clientcert_subject_header_name       = (known after apply)
+      + routing_http_request_x_amzn_mtls_clientcert_validity_header_name      = (known after apply)
+      + routing_http_request_x_amzn_tls_cipher_suite_header_name              = (known after apply)
+      + routing_http_request_x_amzn_tls_version_header_name                   = (known after apply)
+      + routing_http_response_access_control_allow_credentials_header_value   = (known after apply)
+      + routing_http_response_access_control_allow_headers_header_value       = (known after apply)
+      + routing_http_response_access_control_allow_methods_header_value       = (known after apply)
+      + routing_http_response_access_control_allow_origin_header_value        = (known after apply)
+      + routing_http_response_access_control_expose_headers_header_value      = (known after apply)
+      + routing_http_response_access_control_max_age_header_value             = (known after apply)
+      + routing_http_response_content_security_policy_header_value            = (known after apply)
+      + routing_http_response_server_enabled                                  = (known after apply)
+      + routing_http_response_strict_transport_security_header_value          = (known after apply)
+      + routing_http_response_x_content_type_options_header_value             = (known after apply)
+      + routing_http_response_x_frame_options_header_value                    = (known after apply)
+      + ssl_policy                                                            = (known after apply)
+      + tags_all                                                              = {
+          + "alumno"    = "a006"
+          + "curso"     = "c50"
+          + "fase"      = "U2"
+          + "proveedor" = "aws"
+          + "proyecto"  = "NexoAndes"
         }
-      [32m+[0m[0m tags_all               = {
-          [32m+[0m[0m "Name"      = "na-u2-c50-a006-web-sg"
-          [32m+[0m[0m "alumno"    = "a006"
-          [32m+[0m[0m "curso"     = "c50"
-          [32m+[0m[0m "fase"      = "U2"
-          [32m+[0m[0m "proveedor" = "aws"
-          [32m+[0m[0m "proyecto"  = "NexoAndes"
+      + tcp_idle_timeout_seconds                                              = (known after apply)
+
+      + default_action {
+          + order            = (known after apply)
+          + target_group_arn = (known after apply)
+          + type             = "forward"
         }
-      [32m+[0m[0m vpc_id                 = (known after apply)
+
+      + mutual_authentication (known after apply)
     }
 
-[1m  # module.portal.aws_vpc_security_group_egress_rule.alb_to_web[0m will be created
-[0m  [32m+[0m[0m resource "aws_vpc_security_group_egress_rule" "alb_to_web" {
-      [32m+[0m[0m arn                          = (known after apply)
-      [32m+[0m[0m description                  = "HTTP hacia las instancias del Portal."
-      [32m+[0m[0m from_port                    = 80
-      [32m+[0m[0m id                           = (known after apply)
-      [32m+[0m[0m ip_protocol                  = "tcp"
-      [32m+[0m[0m referenced_security_group_id = (known after apply)
-      [32m+[0m[0m region                       = "us-east-1"
-      [32m+[0m[0m security_group_id            = (known after apply)
-      [32m+[0m[0m security_group_rule_id       = (known after apply)
-      [32m+[0m[0m tags_all                     = {
-          [32m+[0m[0m "alumno"    = "a006"
-          [32m+[0m[0m "curso"     = "c50"
-          [32m+[0m[0m "fase"      = "U2"
-          [32m+[0m[0m "proveedor" = "aws"
-          [32m+[0m[0m "proyecto"  = "NexoAndes"
+  # module.portal.aws_lb_target_group.this will be created
+  + resource "aws_lb_target_group" "this" {
+      + arn                                = (known after apply)
+      + arn_suffix                         = (known after apply)
+      + connection_termination             = (known after apply)
+      + deregistration_delay               = "30"
+      + id                                 = (known after apply)
+      + ip_address_type                    = (known after apply)
+      + lambda_multi_value_headers_enabled = false
+      + load_balancer_arns                 = (known after apply)
+      + load_balancing_algorithm_type      = (known after apply)
+      + load_balancing_anomaly_mitigation  = (known after apply)
+      + load_balancing_cross_zone_enabled  = (known after apply)
+      + name                               = "na-u2-c50-a006-tg"
+      + name_prefix                        = (known after apply)
+      + port                               = 80
+      + preserve_client_ip                 = (known after apply)
+      + protocol                           = "HTTP"
+      + protocol_version                   = (known after apply)
+      + proxy_protocol_v2                  = false
+      + region                             = "us-east-1"
+      + slow_start                         = 0
+      + tags                               = {
+          + "Name" = "na-u2-c50-a006-tg"
         }
-      [32m+[0m[0m to_port                      = 80
+      + tags_all                           = {
+          + "Name"      = "na-u2-c50-a006-tg"
+          + "alumno"    = "a006"
+          + "curso"     = "c50"
+          + "fase"      = "U2"
+          + "proveedor" = "aws"
+          + "proyecto"  = "NexoAndes"
+        }
+      + target_type                        = "instance"
+      + vpc_id                             = (known after apply)
+
+      + health_check {
+          + enabled             = true
+          + healthy_threshold   = 2
+          + interval            = 10
+          + matcher             = "200"
+          + path                = "/health"
+          + port                = "traffic-port"
+          + protocol            = "HTTP"
+          + timeout             = 5
+          + unhealthy_threshold = 2
+        }
+
+      + stickiness (known after apply)
+
+      + target_failover (known after apply)
+
+      + target_group_health (known after apply)
+
+      + target_health_state (known after apply)
     }
 
-[1m  # module.portal.aws_vpc_security_group_egress_rule.web_all[0m will be created
-[0m  [32m+[0m[0m resource "aws_vpc_security_group_egress_rule" "web_all" {
-      [32m+[0m[0m arn                    = (known after apply)
-      [32m+[0m[0m cidr_ipv4              = "0.0.0.0/0"
-      [32m+[0m[0m description            = "Salida hacia Internet para el bootstrap."
-      [32m+[0m[0m id                     = (known after apply)
-      [32m+[0m[0m ip_protocol            = "-1"
-      [32m+[0m[0m region                 = "us-east-1"
-      [32m+[0m[0m security_group_id      = (known after apply)
-      [32m+[0m[0m security_group_rule_id = (known after apply)
-      [32m+[0m[0m tags_all               = {
-          [32m+[0m[0m "alumno"    = "a006"
-          [32m+[0m[0m "curso"     = "c50"
-          [32m+[0m[0m "fase"      = "U2"
-          [32m+[0m[0m "proveedor" = "aws"
-          [32m+[0m[0m "proyecto"  = "NexoAndes"
+  # module.portal.aws_s3_bucket_ownership_controls.control will be created
+  + resource "aws_s3_bucket_ownership_controls" "control" {
+      + bucket = (known after apply)
+      + id     = (known after apply)
+      + region = "us-east-1"
+
+      + rule {
+          + object_ownership = "BucketOwnerEnforced"
         }
     }
 
-[1m  # module.portal.aws_vpc_security_group_ingress_rule.alb_http[0m will be created
-[0m  [32m+[0m[0m resource "aws_vpc_security_group_ingress_rule" "alb_http" {
-      [32m+[0m[0m arn                    = (known after apply)
-      [32m+[0m[0m cidr_ipv4              = "0.0.0.0/0"
-      [32m+[0m[0m description            = "HTTP desde Internet."
-      [32m+[0m[0m from_port              = 80
-      [32m+[0m[0m id                     = (known after apply)
-      [32m+[0m[0m ip_protocol            = "tcp"
-      [32m+[0m[0m region                 = "us-east-1"
-      [32m+[0m[0m security_group_id      = (known after apply)
-      [32m+[0m[0m security_group_rule_id = (known after apply)
-      [32m+[0m[0m tags_all               = {
-          [32m+[0m[0m "alumno"    = "a006"
-          [32m+[0m[0m "curso"     = "c50"
-          [32m+[0m[0m "fase"      = "U2"
-          [32m+[0m[0m "proveedor" = "aws"
-          [32m+[0m[0m "proyecto"  = "NexoAndes"
-        }
-      [32m+[0m[0m to_port                = 80
+  # module.portal.aws_s3_bucket_public_access_block.control will be created
+  + resource "aws_s3_bucket_public_access_block" "control" {
+      + block_public_acls       = true
+      + block_public_policy     = true
+      + bucket                  = (known after apply)
+      + id                      = (known after apply)
+      + ignore_public_acls      = true
+      + region                  = "us-east-1"
+      + restrict_public_buckets = true
     }
 
-[1m  # module.portal.aws_vpc_security_group_ingress_rule.web_from_alb[0m will be created
-[0m  [32m+[0m[0m resource "aws_vpc_security_group_ingress_rule" "web_from_alb" {
-      [32m+[0m[0m arn                          = (known after apply)
-      [32m+[0m[0m description                  = "HTTP solo desde el ALB."
-      [32m+[0m[0m from_port                    = 80
-      [32m+[0m[0m id                           = (known after apply)
-      [32m+[0m[0m ip_protocol                  = "tcp"
-      [32m+[0m[0m referenced_security_group_id = (known after apply)
-      [32m+[0m[0m region                       = "us-east-1"
-      [32m+[0m[0m security_group_id            = (known after apply)
-      [32m+[0m[0m security_group_rule_id       = (known after apply)
-      [32m+[0m[0m tags_all                     = {
-          [32m+[0m[0m "alumno"    = "a006"
-          [32m+[0m[0m "curso"     = "c50"
-          [32m+[0m[0m "fase"      = "U2"
-          [32m+[0m[0m "proveedor" = "aws"
-          [32m+[0m[0m "proyecto"  = "NexoAndes"
+  # module.portal.aws_s3_bucket_server_side_encryption_configuration.control will be created
+  + resource "aws_s3_bucket_server_side_encryption_configuration" "control" {
+      + bucket = (known after apply)
+      + id     = (known after apply)
+      + region = "us-east-1"
+
+      + rule {
+          + blocked_encryption_types = (known after apply)
+          + bucket_key_enabled       = (known after apply)
+
+          + apply_server_side_encryption_by_default {
+              + kms_master_key_id = (known after apply)
+              + sse_algorithm     = "AES256"
+            }
         }
-      [32m+[0m[0m to_port                      = 80
     }
 
-[1m  # module.portal.terraform_data.control_bucket[0m will be created
-[0m  [32m+[0m[0m resource "terraform_data" "control_bucket" {
-      [32m+[0m[0m id     = (known after apply)
-      [32m+[0m[0m input  = {
-          [32m+[0m[0m bucket = "na-u3-c50-a006-control-943830680153"
-          [32m+[0m[0m region = "us-east-1"
-          [32m+[0m[0m tags   = "Key=Name,Value=na-u3-c50-a006-control-943830680153 Key=alumno,Value=a006 Key=curso,Value=c50 Key=fase,Value=U3 Key=proveedor,Value=aws Key=proyecto,Value=NexoAndes"
+  # module.portal.aws_security_group.alb will be created
+  + resource "aws_security_group" "alb" {
+      + arn                    = (known after apply)
+      + description            = "HTTP publico hacia el ALB del Portal."
+      + egress                 = (known after apply)
+      + id                     = (known after apply)
+      + ingress                = (known after apply)
+      + name                   = (known after apply)
+      + name_prefix            = "na-u2-c50-a006-alb-"
+      + owner_id               = (known after apply)
+      + region                 = "us-east-1"
+      + revoke_rules_on_delete = false
+      + tags                   = {
+          + "Name" = "na-u2-c50-a006-alb-sg"
         }
-      [32m+[0m[0m output = (known after apply)
+      + tags_all               = {
+          + "Name"      = "na-u2-c50-a006-alb-sg"
+          + "alumno"    = "a006"
+          + "curso"     = "c50"
+          + "fase"      = "U2"
+          + "proveedor" = "aws"
+          + "proyecto"  = "NexoAndes"
+        }
+      + vpc_id                 = (known after apply)
     }
 
-[1mPlan:[0m [0m24 to add, 0 to change, 0 to destroy.
+  # module.portal.aws_security_group.web will be created
+  + resource "aws_security_group" "web" {
+      + arn                    = (known after apply)
+      + description            = "HTTP hacia las instancias, solo desde el ALB."
+      + egress                 = (known after apply)
+      + id                     = (known after apply)
+      + ingress                = (known after apply)
+      + name                   = (known after apply)
+      + name_prefix            = "na-u2-c50-a006-web-"
+      + owner_id               = (known after apply)
+      + region                 = "us-east-1"
+      + revoke_rules_on_delete = false
+      + tags                   = {
+          + "Name" = "na-u2-c50-a006-web-sg"
+        }
+      + tags_all               = {
+          + "Name"      = "na-u2-c50-a006-web-sg"
+          + "alumno"    = "a006"
+          + "curso"     = "c50"
+          + "fase"      = "U2"
+          + "proveedor" = "aws"
+          + "proyecto"  = "NexoAndes"
+        }
+      + vpc_id                 = (known after apply)
+    }
+
+  # module.portal.aws_vpc_security_group_egress_rule.alb_to_web will be created
+  + resource "aws_vpc_security_group_egress_rule" "alb_to_web" {
+      + arn                          = (known after apply)
+      + description                  = "HTTP hacia las instancias del Portal."
+      + from_port                    = 80
+      + id                           = (known after apply)
+      + ip_protocol                  = "tcp"
+      + referenced_security_group_id = (known after apply)
+      + region                       = "us-east-1"
+      + security_group_id            = (known after apply)
+      + security_group_rule_id       = (known after apply)
+      + tags_all                     = {
+          + "alumno"    = "a006"
+          + "curso"     = "c50"
+          + "fase"      = "U2"
+          + "proveedor" = "aws"
+          + "proyecto"  = "NexoAndes"
+        }
+      + to_port                      = 80
+    }
+
+  # module.portal.aws_vpc_security_group_egress_rule.web_all will be created
+  + resource "aws_vpc_security_group_egress_rule" "web_all" {
+      + arn                    = (known after apply)
+      + cidr_ipv4              = "0.0.0.0/0"
+      + description            = "Salida hacia Internet para el bootstrap."
+      + id                     = (known after apply)
+      + ip_protocol            = "-1"
+      + region                 = "us-east-1"
+      + security_group_id      = (known after apply)
+      + security_group_rule_id = (known after apply)
+      + tags_all               = {
+          + "alumno"    = "a006"
+          + "curso"     = "c50"
+          + "fase"      = "U2"
+          + "proveedor" = "aws"
+          + "proyecto"  = "NexoAndes"
+        }
+    }
+
+  # module.portal.aws_vpc_security_group_ingress_rule.alb_http will be created
+  + resource "aws_vpc_security_group_ingress_rule" "alb_http" {
+      + arn                    = (known after apply)
+      + cidr_ipv4              = "0.0.0.0/0"
+      + description            = "HTTP desde Internet."
+      + from_port              = 80
+      + id                     = (known after apply)
+      + ip_protocol            = "tcp"
+      + region                 = "us-east-1"
+      + security_group_id      = (known after apply)
+      + security_group_rule_id = (known after apply)
+      + tags_all               = {
+          + "alumno"    = "a006"
+          + "curso"     = "c50"
+          + "fase"      = "U2"
+          + "proveedor" = "aws"
+          + "proyecto"  = "NexoAndes"
+        }
+      + to_port                = 80
+    }
+
+  # module.portal.aws_vpc_security_group_ingress_rule.web_from_alb will be created
+  + resource "aws_vpc_security_group_ingress_rule" "web_from_alb" {
+      + arn                          = (known after apply)
+      + description                  = "HTTP solo desde el ALB."
+      + from_port                    = 80
+      + id                           = (known after apply)
+      + ip_protocol                  = "tcp"
+      + referenced_security_group_id = (known after apply)
+      + region                       = "us-east-1"
+      + security_group_id            = (known after apply)
+      + security_group_rule_id       = (known after apply)
+      + tags_all                     = {
+          + "alumno"    = "a006"
+          + "curso"     = "c50"
+          + "fase"      = "U2"
+          + "proveedor" = "aws"
+          + "proyecto"  = "NexoAndes"
+        }
+      + to_port                      = 80
+    }
+
+  # module.portal.terraform_data.control_bucket will be created
+  + resource "terraform_data" "control_bucket" {
+      + id     = (known after apply)
+      + input  = {
+          + bucket = "na-u3-c50-a006-control-<cuenta>"
+          + region = "us-east-1"
+          + tags   = "Key=Name,Value=na-u3-c50-a006-control-<cuenta> Key=alumno,Value=a006 Key=curso,Value=c50 Key=fase,Value=U3 Key=proveedor,Value=aws Key=proyecto,Value=NexoAndes"
+        }
+      + output = (known after apply)
+    }
+
+Plan: 24 to add, 0 to change, 0 to destroy.
 
 Changes to Outputs:
-  [32m+[0m[0m alb_dns_name            = (known after apply)
-  [32m+[0m[0m ami_id                  = "ami-014035e58e83d7505"
-  [32m+[0m[0m app_version             = "v1"
-  [32m+[0m[0m asg_habilitado          = false
-  [32m+[0m[0m asg_name                = "na-u3-c50-a006-asg"
-  [32m+[0m[0m bootstrap_gzip_bytes    = (known after apply)
-  [32m+[0m[0m build_ref               = "94daaa192fc9"
-  [32m+[0m[0m capacidad               = {
-      [32m+[0m[0m limite  = 6
-      [32m+[0m[0m maxima  = 4
-      [32m+[0m[0m minima  = 2
-      [32m+[0m[0m reserva = 2
+  + alb_dns_name            = (known after apply)
+  + ami_id                  = "ami-014035e58e83d7505"
+  + app_version             = "v1"
+  + asg_habilitado          = false
+  + asg_name                = "na-u3-c50-a006-asg"
+  + bootstrap_gzip_bytes    = (known after apply)
+  + build_ref               = "94daaa192fc9"
+  + capacidad               = {
+      + limite  = 6
+      + maxima  = 4
+      + minima  = 2
+      + reserva = 2
     }
-  [32m+[0m[0m control_bucket          = "na-u3-c50-a006-control-943830680153"
-  [32m+[0m[0m control_prefix          = "na-u3-c50-a006/control"
-  [32m+[0m[0m cpu_target              = 25
-  [32m+[0m[0m dashboard_name          = "na-u3-c50-a006-panel"
-  [32m+[0m[0m escalamiento            = {
-      [32m+[0m[0m asg_creado        = false
-      [32m+[0m[0m health_check_type = [90mnull[0m[0m
-      [32m+[0m[0m max_size          = [90mnull[0m[0m
-      [32m+[0m[0m policy_type       = [90mnull[0m[0m
+  + control_bucket          = "na-u3-c50-a006-control-<cuenta>"
+  + control_prefix          = "na-u3-c50-a006/control"
+  + cpu_target              = 25
+  + dashboard_name          = "na-u3-c50-a006-panel"
+  + escalamiento            = {
+      + asg_creado        = false
+      + health_check_type = null
+      + max_size          = null
+      + policy_type       = null
     }
-  [32m+[0m[0m launch_template_id      = (known after apply)
-  [32m+[0m[0m launch_template_version = (known after apply)
-  [32m+[0m[0m name_prefix             = "na-u2-c50-a006"
-  [32m+[0m[0m name_prefix_u3          = "na-u3-c50-a006"
-  [32m+[0m[0m portal_url              = (known after apply)
-  [32m+[0m[0m subnet_cidrs            = [
-      [32m+[0m[0m "10.6.10.0/24",
-      [32m+[0m[0m "10.6.20.0/24",
+  + launch_template_id      = (known after apply)
+  + launch_template_version = (known after apply)
+  + name_prefix             = "na-u2-c50-a006"
+  + name_prefix_u3          = "na-u3-c50-a006"
+  + portal_url              = (known after apply)
+  + subnet_cidrs            = [
+      + "10.6.10.0/24",
+      + "10.6.20.0/24",
     ]
-  [32m+[0m[0m target_group_arn        = (known after apply)
-  [32m+[0m[0m vpc_cidr                = "10.6.0.0/16"
-  [32m+[0m[0m vpc_id                  = (known after apply)
-[90m
-─────────────────────────────────────────────────────────────────────────────[0m
+  + target_group_arn        = (known after apply)
+  + vpc_cidr                = "10.6.0.0/16"
+  + vpc_id                  = (known after apply)
+
+─────────────────────────────────────────────────────────────────────────────
 
 Saved the plan to: restaura1.tfplan
 

@@ -1,5 +1,5 @@
 Consulta UTC: 2026-12-16T20:28:33Z
-arn:aws:sts::943830680153:assumed-role/voclabs/user4983589=Martin_Lopez
+arn:aws:sts::<cuenta>:assumed-role/voclabs/user4983589=Martin_Lopez
 == us-east-1 EC2 no terminadas
 == us-east-1 ASG
 == us-west-2 EC2 no terminadas

@@ -100,3 +100,7 @@ No se versionan credenciales, tokens, claves privadas, archivos de state ni plan
 ## Limpieza
 
 El destroy se ejecuta por el pipeline con aprobación. Después se confirma con consultas independientes que no quedan EC2, ASG, ALB ni bucket de control. El bucket del backend se conserva, porque guarda el state de todas las fases.
+
+## Diagrama del cambio (examen)
+
+![Diagrama del cambio a la versión et](docs/diagrama_examen.png)

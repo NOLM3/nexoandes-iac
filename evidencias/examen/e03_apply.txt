@@ -1,14 +1,14 @@
 ##[group]Run date -u +"Inicio del apply (UTC): %Y-%m-%dT%H:%M:%SZ"
-[36;1mdate -u +"Inicio del apply (UTC): %Y-%m-%dT%H:%M:%SZ"[0m
-[36;1mdate -u +"Fin del apply (UTC): %Y-%m-%dT%H:%M:%SZ"[0m
+date -u +"Inicio del apply (UTC): %Y-%m-%dT%H:%M:%SZ"
+date -u +"Fin del apply (UTC): %Y-%m-%dT%H:%M:%SZ"
 Inicio del apply (UTC): 2026-12-16T21:37:48Z
-[0m[1mmodule.portal.aws_cloudwatch_dashboard.this: Modifications complete after 0s [id=na-u3-c50-a006-panel][0m
-[0m[1mmodule.portal.aws_launch_template.this: Modifications complete after 6s [id=lt-005b0ebc60315b9f1][0m
-[0m[1mmodule.portal.aws_autoscaling_group.this[0]: Creation complete after 1m38s [id=na-u3-c50-a006-asg-et-5c53ffaf1b5f][0m
-[0m[1mmodule.portal.aws_autoscaling_policy.cpu[0]: Creation complete after 0s [id=na-u3-c50-a006-cpu-target][0m
-[0m[1mmodule.portal.aws_autoscaling_policy.cpu[0] (deposed object dfef778d): Destroying... [id=na-u3-c50-a006-cpu-target][0m[0m
-[0m[1mmodule.portal.aws_autoscaling_policy.cpu[0]: Destruction complete after 1s[0m
-[0m[1mmodule.portal.aws_autoscaling_group.this[0] (deposed object 6aae3a7a): Destroying... [id=na-u3-c50-a006-asg][0m[0m
-[0m[1mmodule.portal.aws_autoscaling_group.this[0]: Destruction complete after 1m43s[0m
-Apply complete! Resources: 2 added, 2 changed, 2 destroyed.[0m
+module.portal.aws_cloudwatch_dashboard.this: Modifications complete after 0s [id=na-u3-c50-a006-panel]
+module.portal.aws_launch_template.this: Modifications complete after 6s [id=lt-005b0ebc60315b9f1]
+module.portal.aws_autoscaling_group.this[0]: Creation complete after 1m38s [id=na-u3-c50-a006-asg-et-5c53ffaf1b5f]
+module.portal.aws_autoscaling_policy.cpu[0]: Creation complete after 0s [id=na-u3-c50-a006-cpu-target]
+module.portal.aws_autoscaling_policy.cpu[0] (deposed object dfef778d): Destroying... [id=na-u3-c50-a006-cpu-target]
+module.portal.aws_autoscaling_policy.cpu[0]: Destruction complete after 1s
+module.portal.aws_autoscaling_group.this[0] (deposed object 6aae3a7a): Destroying... [id=na-u3-c50-a006-asg]
+module.portal.aws_autoscaling_group.this[0]: Destruction complete after 1m43s
+Apply complete! Resources: 2 added, 2 changed, 2 destroyed.
 Fin del apply (UTC): 2026-12-16T21:41:20Z

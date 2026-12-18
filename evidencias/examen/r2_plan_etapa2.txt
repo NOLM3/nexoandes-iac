@@ -1,160 +1,160 @@
-[0m[1mmodule.portal.data.aws_caller_identity.current: Reading...[0m[0m
-[0m[1mmodule.network.aws_vpc.this: Refreshing state... [id=vpc-0f5d3a0b0c1484512][0m
-[0m[1mmodule.portal.data.aws_caller_identity.current: Read complete after 0s [id=943830680153][0m
-[0m[1mmodule.portal.terraform_data.control_bucket: Refreshing state... [id=b0384c1e-bb39-6bb8-2450-99f62dc0cc68][0m
-[0m[1mmodule.portal.aws_s3_bucket_ownership_controls.control: Refreshing state... [id=na-u3-c50-a006-control-943830680153][0m
-[0m[1mmodule.portal.aws_s3_bucket_public_access_block.control: Refreshing state... [id=na-u3-c50-a006-control-943830680153][0m
-[0m[1mmodule.portal.aws_s3_bucket_server_side_encryption_configuration.control: Refreshing state... [id=na-u3-c50-a006-control-943830680153][0m
-[0m[1mmodule.network.aws_internet_gateway.this: Refreshing state... [id=igw-0269d0e23867d5f5a][0m
-[0m[1mmodule.network.aws_default_security_group.default: Refreshing state... [id=sg-0182242efb5c9f4ed][0m
-[0m[1mmodule.network.aws_subnet.public["b"]: Refreshing state... [id=subnet-0b57013bc2cf7d784][0m
-[0m[1mmodule.portal.aws_security_group.web: Refreshing state... [id=sg-02a8a64b99cca793c][0m
-[0m[1mmodule.portal.aws_security_group.alb: Refreshing state... [id=sg-0162c125206705a0d][0m
-[0m[1mmodule.network.aws_subnet.public["a"]: Refreshing state... [id=subnet-07040a4bf4216ca48][0m
-[0m[1mmodule.portal.aws_lb_target_group.this: Refreshing state... [id=arn:aws:elasticloadbalancing:us-east-1:943830680153:targetgroup/na-u2-c50-a006-tg/c279cea069943525][0m
-[0m[1mmodule.network.aws_route_table.public: Refreshing state... [id=rtb-094d1d6084a256914][0m
-[0m[1mmodule.portal.aws_vpc_security_group_egress_rule.web_all: Refreshing state... [id=sgr-0c64b2b71e9840bb4][0m
-[0m[1mmodule.portal.aws_vpc_security_group_ingress_rule.alb_http: Refreshing state... [id=sgr-056abbdf25d4be42b][0m
-[0m[1mmodule.portal.aws_vpc_security_group_ingress_rule.web_from_alb: Refreshing state... [id=sgr-0bb8795fc4774e8dd][0m
-[0m[1mmodule.portal.aws_vpc_security_group_egress_rule.alb_to_web: Refreshing state... [id=sgr-031dbd38f86d4c652][0m
-[0m[1mmodule.network.aws_route_table_association.public["b"]: Refreshing state... [id=rtbassoc-0825eabbdff1a8c72][0m
-[0m[1mmodule.network.aws_route_table_association.public["a"]: Refreshing state... [id=rtbassoc-092e901cf07ac3e7f][0m
-[0m[1mmodule.portal.aws_lb.this: Refreshing state... [id=arn:aws:elasticloadbalancing:us-east-1:943830680153:loadbalancer/app/na-u2-c50-a006-alb/9c0f60d7057304c8][0m
-[0m[1mmodule.portal.aws_launch_template.this: Refreshing state... [id=lt-005b0ebc60315b9f1][0m
-[0m[1mmodule.portal.aws_cloudwatch_metric_alarm.destinos_no_saludables: Refreshing state... [id=na-u3-c50-a006-alarm-destinos-no-saludables][0m
-[0m[1mmodule.portal.aws_lb_listener.http: Refreshing state... [id=arn:aws:elasticloadbalancing:us-east-1:943830680153:listener/app/na-u2-c50-a006-alb/9c0f60d7057304c8/7a884579858c283c][0m
-[0m[1mmodule.portal.aws_cloudwatch_dashboard.this: Refreshing state... [id=na-u3-c50-a006-panel][0m
+module.portal.data.aws_caller_identity.current: Reading...
+module.network.aws_vpc.this: Refreshing state... [id=vpc-0f5d3a0b0c1484512]
+module.portal.data.aws_caller_identity.current: Read complete after 0s [id=<cuenta>]
+module.portal.terraform_data.control_bucket: Refreshing state... [id=b0384c1e-bb39-6bb8-2450-99f62dc0cc68]
+module.portal.aws_s3_bucket_ownership_controls.control: Refreshing state... [id=na-u3-c50-a006-control-<cuenta>]
+module.portal.aws_s3_bucket_public_access_block.control: Refreshing state... [id=na-u3-c50-a006-control-<cuenta>]
+module.portal.aws_s3_bucket_server_side_encryption_configuration.control: Refreshing state... [id=na-u3-c50-a006-control-<cuenta>]
+module.network.aws_internet_gateway.this: Refreshing state... [id=igw-0269d0e23867d5f5a]
+module.network.aws_default_security_group.default: Refreshing state... [id=sg-0182242efb5c9f4ed]
+module.network.aws_subnet.public["b"]: Refreshing state... [id=subnet-0b57013bc2cf7d784]
+module.portal.aws_security_group.web: Refreshing state... [id=sg-02a8a64b99cca793c]
+module.portal.aws_security_group.alb: Refreshing state... [id=sg-0162c125206705a0d]
+module.network.aws_subnet.public["a"]: Refreshing state... [id=subnet-07040a4bf4216ca48]
+module.portal.aws_lb_target_group.this: Refreshing state... [id=arn:aws:elasticloadbalancing:us-east-1:<cuenta>:targetgroup/na-u2-c50-a006-tg/c279cea069943525]
+module.network.aws_route_table.public: Refreshing state... [id=rtb-094d1d6084a256914]
+module.portal.aws_vpc_security_group_egress_rule.web_all: Refreshing state... [id=sgr-0c64b2b71e9840bb4]
+module.portal.aws_vpc_security_group_ingress_rule.alb_http: Refreshing state... [id=sgr-056abbdf25d4be42b]
+module.portal.aws_vpc_security_group_ingress_rule.web_from_alb: Refreshing state... [id=sgr-0bb8795fc4774e8dd]
+module.portal.aws_vpc_security_group_egress_rule.alb_to_web: Refreshing state... [id=sgr-031dbd38f86d4c652]
+module.network.aws_route_table_association.public["b"]: Refreshing state... [id=rtbassoc-0825eabbdff1a8c72]
+module.network.aws_route_table_association.public["a"]: Refreshing state... [id=rtbassoc-092e901cf07ac3e7f]
+module.portal.aws_lb.this: Refreshing state... [id=arn:aws:elasticloadbalancing:us-east-1:<cuenta>:loadbalancer/app/na-u2-c50-a006-alb/9c0f60d7057304c8]
+module.portal.aws_launch_template.this: Refreshing state... [id=lt-005b0ebc60315b9f1]
+module.portal.aws_cloudwatch_metric_alarm.destinos_no_saludables: Refreshing state... [id=na-u3-c50-a006-alarm-destinos-no-saludables]
+module.portal.aws_lb_listener.http: Refreshing state... [id=arn:aws:elasticloadbalancing:us-east-1:<cuenta>:listener/app/na-u2-c50-a006-alb/9c0f60d7057304c8/7a884579858c283c]
+module.portal.aws_cloudwatch_dashboard.this: Refreshing state... [id=na-u3-c50-a006-panel]
 
 Terraform used the selected providers to generate the following execution
 plan. Resource actions are indicated with the following symbols:
-  [32m+[0m create[0m
+  + create
 
 Terraform will perform the following actions:
 
-[1m  # module.portal.aws_autoscaling_group.this[0][0m will be created
-[0m  [32m+[0m[0m resource "aws_autoscaling_group" "this" {
-      [32m+[0m[0m arn                              = (known after apply)
-      [32m+[0m[0m availability_zones               = (known after apply)
-      [32m+[0m[0m default_cooldown                 = (known after apply)
-      [32m+[0m[0m default_instance_warmup          = 300
-      [32m+[0m[0m desired_capacity                 = 2
-      [32m+[0m[0m enabled_metrics                  = [
-          [32m+[0m[0m "GroupDesiredCapacity",
-          [32m+[0m[0m "GroupInServiceInstances",
-          [32m+[0m[0m "GroupMaxSize",
-          [32m+[0m[0m "GroupMinSize",
-          [32m+[0m[0m "GroupPendingInstances",
-          [32m+[0m[0m "GroupTerminatingInstances",
-          [32m+[0m[0m "GroupTotalInstances",
+  # module.portal.aws_autoscaling_group.this[0] will be created
+  + resource "aws_autoscaling_group" "this" {
+      + arn                              = (known after apply)
+      + availability_zones               = (known after apply)
+      + default_cooldown                 = (known after apply)
+      + default_instance_warmup          = 300
+      + desired_capacity                 = 2
+      + enabled_metrics                  = [
+          + "GroupDesiredCapacity",
+          + "GroupInServiceInstances",
+          + "GroupMaxSize",
+          + "GroupMinSize",
+          + "GroupPendingInstances",
+          + "GroupTerminatingInstances",
+          + "GroupTotalInstances",
         ]
-      [32m+[0m[0m force_delete                     = false
-      [32m+[0m[0m force_delete_warm_pool           = false
-      [32m+[0m[0m health_check_grace_period        = 300
-      [32m+[0m[0m health_check_type                = "ELB"
-      [32m+[0m[0m id                               = (known after apply)
-      [32m+[0m[0m ignore_failed_scaling_activities = false
-      [32m+[0m[0m load_balancers                   = (known after apply)
-      [32m+[0m[0m max_size                         = 4
-      [32m+[0m[0m metrics_granularity              = "1Minute"
-      [32m+[0m[0m min_elb_capacity                 = 2
-      [32m+[0m[0m min_size                         = 2
-      [32m+[0m[0m name                             = "na-u3-c50-a006-asg"
-      [32m+[0m[0m name_prefix                      = (known after apply)
-      [32m+[0m[0m predicted_capacity               = (known after apply)
-      [32m+[0m[0m protect_from_scale_in            = false
-      [32m+[0m[0m region                           = "us-east-1"
-      [32m+[0m[0m service_linked_role_arn          = (known after apply)
-      [32m+[0m[0m target_group_arns                = [
-          [32m+[0m[0m "arn:aws:elasticloadbalancing:us-east-1:943830680153:targetgroup/na-u2-c50-a006-tg/c279cea069943525",
+      + force_delete                     = false
+      + force_delete_warm_pool           = false
+      + health_check_grace_period        = 300
+      + health_check_type                = "ELB"
+      + id                               = (known after apply)
+      + ignore_failed_scaling_activities = false
+      + load_balancers                   = (known after apply)
+      + max_size                         = 4
+      + metrics_granularity              = "1Minute"
+      + min_elb_capacity                 = 2
+      + min_size                         = 2
+      + name                             = "na-u3-c50-a006-asg"
+      + name_prefix                      = (known after apply)
+      + predicted_capacity               = (known after apply)
+      + protect_from_scale_in            = false
+      + region                           = "us-east-1"
+      + service_linked_role_arn          = (known after apply)
+      + target_group_arns                = [
+          + "arn:aws:elasticloadbalancing:us-east-1:<cuenta>:targetgroup/na-u2-c50-a006-tg/c279cea069943525",
         ]
-      [32m+[0m[0m vpc_zone_identifier              = [
-          [32m+[0m[0m "subnet-07040a4bf4216ca48",
-          [32m+[0m[0m "subnet-0b57013bc2cf7d784",
+      + vpc_zone_identifier              = [
+          + "subnet-07040a4bf4216ca48",
+          + "subnet-0b57013bc2cf7d784",
         ]
-      [32m+[0m[0m wait_for_capacity_timeout        = "15m"
-      [32m+[0m[0m warm_pool_size                   = (known after apply)
+      + wait_for_capacity_timeout        = "15m"
+      + warm_pool_size                   = (known after apply)
 
-      [32m+[0m[0m availability_zone_distribution (known after apply)
+      + availability_zone_distribution (known after apply)
 
-      [32m+[0m[0m capacity_reservation_specification (known after apply)
+      + capacity_reservation_specification (known after apply)
 
-      [32m+[0m[0m instance_lifecycle_policy (known after apply)
+      + instance_lifecycle_policy (known after apply)
 
-      [32m+[0m[0m launch_template {
-          [32m+[0m[0m id      = "lt-005b0ebc60315b9f1"
-          [32m+[0m[0m name    = (known after apply)
-          [32m+[0m[0m version = "1"
+      + launch_template {
+          + id      = "lt-005b0ebc60315b9f1"
+          + name    = (known after apply)
+          + version = "1"
         }
 
-      [32m+[0m[0m mixed_instances_policy (known after apply)
+      + mixed_instances_policy (known after apply)
 
-      [32m+[0m[0m tag {
-          [32m+[0m[0m key                 = "Name"
-          [32m+[0m[0m propagate_at_launch = false
-          [32m+[0m[0m value               = "na-u3-c50-a006-asg"
+      + tag {
+          + key                 = "Name"
+          + propagate_at_launch = false
+          + value               = "na-u3-c50-a006-asg"
         }
-      [32m+[0m[0m tag {
-          [32m+[0m[0m key                 = "alumno"
-          [32m+[0m[0m propagate_at_launch = false
-          [32m+[0m[0m value               = "a006"
+      + tag {
+          + key                 = "alumno"
+          + propagate_at_launch = false
+          + value               = "a006"
         }
-      [32m+[0m[0m tag {
-          [32m+[0m[0m key                 = "curso"
-          [32m+[0m[0m propagate_at_launch = false
-          [32m+[0m[0m value               = "c50"
+      + tag {
+          + key                 = "curso"
+          + propagate_at_launch = false
+          + value               = "c50"
         }
-      [32m+[0m[0m tag {
-          [32m+[0m[0m key                 = "fase"
-          [32m+[0m[0m propagate_at_launch = false
-          [32m+[0m[0m value               = "U3"
+      + tag {
+          + key                 = "fase"
+          + propagate_at_launch = false
+          + value               = "U3"
         }
-      [32m+[0m[0m tag {
-          [32m+[0m[0m key                 = "proveedor"
-          [32m+[0m[0m propagate_at_launch = false
-          [32m+[0m[0m value               = "aws"
+      + tag {
+          + key                 = "proveedor"
+          + propagate_at_launch = false
+          + value               = "aws"
         }
-      [32m+[0m[0m tag {
-          [32m+[0m[0m key                 = "proyecto"
-          [32m+[0m[0m propagate_at_launch = false
-          [32m+[0m[0m value               = "NexoAndes"
+      + tag {
+          + key                 = "proyecto"
+          + propagate_at_launch = false
+          + value               = "NexoAndes"
         }
 
-      [32m+[0m[0m traffic_source (known after apply)
+      + traffic_source (known after apply)
     }
 
-[1m  # module.portal.aws_autoscaling_policy.cpu[0][0m will be created
-[0m  [32m+[0m[0m resource "aws_autoscaling_policy" "cpu" {
-      [32m+[0m[0m arn                     = (known after apply)
-      [32m+[0m[0m autoscaling_group_name  = "na-u3-c50-a006-asg"
-      [32m+[0m[0m enabled                 = true
-      [32m+[0m[0m id                      = (known after apply)
-      [32m+[0m[0m metric_aggregation_type = (known after apply)
-      [32m+[0m[0m name                    = "na-u3-c50-a006-cpu-target"
-      [32m+[0m[0m policy_type             = "TargetTrackingScaling"
-      [32m+[0m[0m region                  = "us-east-1"
+  # module.portal.aws_autoscaling_policy.cpu[0] will be created
+  + resource "aws_autoscaling_policy" "cpu" {
+      + arn                     = (known after apply)
+      + autoscaling_group_name  = "na-u3-c50-a006-asg"
+      + enabled                 = true
+      + id                      = (known after apply)
+      + metric_aggregation_type = (known after apply)
+      + name                    = "na-u3-c50-a006-cpu-target"
+      + policy_type             = "TargetTrackingScaling"
+      + region                  = "us-east-1"
 
-      [32m+[0m[0m target_tracking_configuration {
-          [32m+[0m[0m disable_scale_in = false
-          [32m+[0m[0m target_value     = 25
+      + target_tracking_configuration {
+          + disable_scale_in = false
+          + target_value     = 25
 
-          [32m+[0m[0m predefined_metric_specification {
-              [32m+[0m[0m predefined_metric_type = "ASGAverageCPUUtilization"
+          + predefined_metric_specification {
+              + predefined_metric_type = "ASGAverageCPUUtilization"
             }
         }
     }
 
-[1mPlan:[0m [0m2 to add, 0 to change, 0 to destroy.
+Plan: 2 to add, 0 to change, 0 to destroy.
 
 Changes to Outputs:
-  [33m~[0m[0m asg_habilitado          = false [33m->[0m[0m true
-  [33m~[0m[0m escalamiento            = {
-      [33m~[0m[0m asg_creado        = false [33m->[0m[0m true
-      [33m~[0m[0m health_check_type = [90mnull[0m[0m [33m->[0m[0m "ELB"
-      [33m~[0m[0m max_size          = [90mnull[0m[0m [33m->[0m[0m 4
-      [33m~[0m[0m policy_type       = [90mnull[0m[0m [33m->[0m[0m "TargetTrackingScaling"
+  ~ asg_habilitado          = false -> true
+  ~ escalamiento            = {
+      ~ asg_creado        = false -> true
+      ~ health_check_type = null -> "ELB"
+      ~ max_size          = null -> 4
+      ~ policy_type       = null -> "TargetTrackingScaling"
     }
-[90m
-─────────────────────────────────────────────────────────────────────────────[0m
+
+─────────────────────────────────────────────────────────────────────────────
 
 Saved the plan to: restaura2.tfplan
 
