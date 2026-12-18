@@ -1,0 +1,22 @@
+[
+    {
+        "Grupo": "na-u3-c50-a006-asg-et-5c53ffaf1b5f",
+        "Min": 2,
+        "Max": 3,
+        "Deseada": 2,
+        "Instancias": [
+            [
+                "i-071dc3b280bc53892",
+                "us-east-1a",
+                "Healthy",
+                "2"
+            ],
+            [
+                "i-0859de67af53b87fb",
+                "us-east-1b",
+                "Healthy",
+                "2"
+            ]
+        ]
+    }
+]

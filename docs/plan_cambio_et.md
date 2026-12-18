@@ -48,3 +48,20 @@ Declarado antes de ejecutar. Contexto: AWS Academy Learner Lab, cuenta 9438•�
 ## Ensayos posteriores (separados)
 - Demanda: carga del Portal en una instancia, aumento a 3 y retorno a 2, observando hasta 40 min.
 - Falla: una sola falla controlada en la instancia A. Detección, reemplazo por B y /api/check de B por el ALB con versión et.
+
+## Ensayo de demanda E04 (declarado antes de ejecutar)
+- Restricción: el Portal admite un solo ensayo activo y carga solo la instancia receptora (máximo 2 procesos al 70 % de una CPU). En t3.micro (2 vCPU) la receptora llega a ~70 % y la CPU media del grupo de 2 a ~36 % (35,5 % medido en U3), bajo el objetivo de 40 %.
+- Se mantiene la configuración exigida (objetivo 40 %, mínimo 2, máximo 3); sin adaptación autorizada no se modifica.
+- Ensayo e04-demanda: 2 procesos, 70 %, 300 s en la instancia receptora; observación de 40 min. Resultado esperado: media ~36 %, sin aumento automático. Se registra el resultado real sin repetir el control.
+
+## Reanudación tras el corte de sesión (registrada antes del ensayo de falla)
+- Al terminar la sesión del Learner Lab se perdieron las instancias. Al retomar (2026-12-18T17:44:04Z): 0 EC2, ASG con deseada 2 y 0 instancias, ALB con 503.
+- El ASG reintentó a las 16:34, 17:07 y 17:39 UTC, siempre con "Client.InternalError: Client error on launch", con la sesión inactiva o recién iniciada. La llave aws/ebs estaba habilitada y la AMI disponible.
+- Prueba de lanzamiento con la misma Launch Template a las 17:50:22Z: running, sin error; se terminó de inmediato. El grupo se recupera con su reintento automático, sin cambios de configuración.
+
+## Ensayo de falla E05 (declarado antes de ejecutar)
+- Condición previa: 2 instancias InService y healthy, ambas con más de 300 s desde InService (gracia), sin otro ensayo activo, inventario ≤ 3 EC2.
+- Acción: una sola falla controlada desde el Portal en la instancia A (la receptora), con confirmación FALLA <id>. A responde 503 en /health y /api/check.
+- Esperado: el ALB marca A no saludable tras 2 chequeos fallidos (menos de 1 minuto); el ASG (salud ELB) termina A y lanza B con otro ID; B queda healthy en menos de 10 minutos.
+- Aceptación: B pertenece al grupo, está healthy y responde /api/check por el ALB identificándose como B, con versión et, build 5c53ffaf1b5f y functional true; capacidad final de 2 destinos sanos. Se acepta degradación parcial mientras A falla.
+- Observación: monitores HTTP y del controlador durante 30 minutos. No se reinicia ni repara A a mano.

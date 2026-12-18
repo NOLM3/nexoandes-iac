@@ -1,0 +1,26 @@
+Consulta UTC: 2026-12-18T17:44:04Z
+na-u3-c50-a006-asg-et-5c53ffaf1b5f	2	2	3	0
+<html>
+<head><title>503 Service Temporarily Unavailable</title></head>
+<body>
+<center><h1>503 Service Temporarily Unavailable</h1></center>
+</body>
+</html>
+2026-12-18T17:39:14.877000+00:00	Cancelled	Launching a new EC2 instance: i-0309dc0d1f97877c9.  Status Reason: Instance became unhealthy while waiting for instance to be in InService state. Termination Reason: Client.InternalError: Client error on launch	Instance became unhealthy while waiting for instance to be in InService state. Termination Reason: Client.InternalError: Client error on launch
+2026-12-18T17:39:14.821000+00:00	Cancelled	Launching a new EC2 instance: i-034bfc26408a81b7f.  Status Reason: Instance became unhealthy while waiting for instance to be in InService state. Termination Reason: Client.InternalError: Client error on launch	Instance became unhealthy while waiting for instance to be in InService state. Termination Reason: Client.InternalError: Client error on launch
+2026-12-18T17:07:04.257000+00:00	Cancelled	Launching a new EC2 instance: i-0e242c9e896ca93e4.  Status Reason: Instance became unhealthy while waiting for instance to be in InService state. Termination Reason: Client.InternalError: Client error on launch	Instance became unhealthy while waiting for instance to be in InService state. Termination Reason: Client.InternalError: Client error on launch
+2026-12-18T17:07:04.247000+00:00	Cancelled	Launching a new EC2 instance: i-05d9dde12dc3eca38.  Status Reason: Instance became unhealthy while waiting for instance to be in InService state. Termination Reason: Client.InternalError: Client error on launch	Instance became unhealthy while waiting for instance to be in InService state. Termination Reason: Client.InternalError: Client error on launch
+2026-12-18T16:34:54.109000+00:00	Cancelled	Launching a new EC2 instance: i-0aa04b0b02dac50ff.  Status Reason: Instance became unhealthy while waiting for instance to be in InService state. Termination Reason: Client.InternalError: Client error on launch	Instance became unhealthy while waiting for instance to be in InService state. Termination Reason: Client.InternalError: Client error on launch
+2026-12-18T16:34:53.875000+00:00	Cancelled	Launching a new EC2 instance: i-0988d0e20ac6f9e43.  Status Reason: Instance became unhealthy while waiting for instance to be in InService state. Termination Reason: Client.InternalError: Client error on launch	Instance became unhealthy while waiting for instance to be in InService state. Termination Reason: Client.InternalError: Client error on launch
+None
+False
+alias/aws/ebs
+47425d1b-2125-48be-a968-db088ff6cf41	Enabled	AWS
+ami-014035e58e83d7505	available	2028-12-02T11:56:26.000Z
+Reanudación del proceso Launch UTC: 2026-12-18T17:47:19Z
+2026-12-18T17:39:14.877000+00:00	Cancelled	Launching a new EC2 instance: i-0309dc0d1f97877c9.  Status Reason: Instance became unhealthy while waiting for instance to be in InService state. Termination Reason: Client.InternalError: Client error on launch
+2026-12-18T17:39:14.821000+00:00	Cancelled	Launching a new EC2 instance: i-034bfc26408a81b7f.  Status Reason: Instance became unhealthy while waiting for instance to be in InService state. Termination Reason: Client.InternalError: Client error on launch
+None
+Prueba de lanzamiento: i-0180b2aee5d0c2d62 17:50:22Z
+i-0180b2aee5d0c2d62	running	None
+shutting-down
